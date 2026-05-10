@@ -1,0 +1,5980 @@
+{
+  "scene": "tabletennis",
+  "detailed": 0,
+  "audio_path": "preview.mp4",
+  "audio_time": "20260328-114125",
+  "video_time": "20260328-114125",
+  "offset_frame": -21,
+  "offset_time": -0.7,
+  "fps": 30,
+  "annotations": [
+    {
+      "event_name": "ball",
+      "start_time": 1.025,
+      "end_time": 1.843,
+      "moving": 1,
+      "location": {
+        "heading": 149.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 68.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 1.843,
+      "end_time": 2.746,
+      "moving": 1,
+      "location": {
+        "heading": 68.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 143.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 2.746,
+      "end_time": 3.581,
+      "moving": 1,
+      "location": {
+        "heading": 143.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 75.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 3.581,
+      "end_time": 4.178,
+      "moving": 1,
+      "location": {
+        "heading": 75.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 132.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 4.178,
+      "end_time": 5.21,
+      "moving": 1,
+      "location": {
+        "heading": 132.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 72.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 5.21,
+      "end_time": 6.073,
+      "moving": 1,
+      "location": {
+        "heading": 72.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 160.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 6.129,
+      "end_time": 7.014,
+      "moving": 1,
+      "location": {
+        "heading": 160.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 73.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 7.24,
+      "end_time": 8.061,
+      "moving": 1,
+      "location": {
+        "heading": 73.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 126.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 8.061,
+      "end_time": 9.421,
+      "moving": 1,
+      "location": {
+        "heading": 126.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 51.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 10.707,
+      "end_time": 11.58,
+      "moving": 1,
+      "location": {
+        "heading": 57.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 136.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 11.58,
+      "end_time": 12.129,
+      "moving": 1,
+      "location": {
+        "heading": 136.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 69.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 12.129,
+      "end_time": 12.714,
+      "moving": 1,
+      "location": {
+        "heading": 69.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 136.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 12.714,
+      "end_time": 13.583,
+      "moving": 1,
+      "location": {
+        "heading": 136.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 55.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 13.583,
+      "end_time": 14.502,
+      "moving": 1,
+      "location": {
+        "heading": 55.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 132.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 16.116,
+      "end_time": 17.141,
+      "moving": 1,
+      "location": {
+        "heading": 68.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 127.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 17.141,
+      "end_time": 18.262,
+      "moving": 1,
+      "location": {
+        "heading": 127.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 47.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 19.738,
+      "end_time": 20.54,
+      "moving": 1,
+      "location": {
+        "heading": 60.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 132.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 20.598,
+      "end_time": 21.198,
+      "moving": 1,
+      "location": {
+        "heading": 132.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 70.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 21.198,
+      "end_time": 22.058,
+      "moving": 1,
+      "location": {
+        "heading": 70.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 135.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 22.058,
+      "end_time": 23.148,
+      "moving": 1,
+      "location": {
+        "heading": 135.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 53.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 23.22,
+      "end_time": 23.647,
+      "moving": 1,
+      "location": {
+        "heading": 52.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 143.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 23.647,
+      "end_time": 24.704,
+      "moving": 1,
+      "location": {
+        "heading": 143.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 52.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 24.704,
+      "end_time": 26.035,
+      "moving": 1,
+      "location": {
+        "heading": 52.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 144.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 27.675,
+      "end_time": 28.719,
+      "moving": 1,
+      "location": {
+        "heading": 139.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 74.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 28.719,
+      "end_time": 30.331,
+      "moving": 1,
+      "location": {
+        "heading": 74.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 124.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 31.105,
+      "end_time": 32.111,
+      "moving": 1,
+      "location": {
+        "heading": 135.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 67.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 32.111,
+      "end_time": 32.89,
+      "moving": 1,
+      "location": {
+        "heading": 71.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 133.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 32.89,
+      "end_time": 33.891,
+      "moving": 1,
+      "location": {
+        "heading": 133.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 49.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 33.891,
+      "end_time": 35.344,
+      "moving": 1,
+      "location": {
+        "heading": 49.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 35.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 38.741,
+      "end_time": 40.278,
+      "moving": 1,
+      "location": {
+        "heading": 66.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 141.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 40.656,
+      "end_time": 42.009,
+      "moving": 1,
+      "location": {
+        "heading": 141.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 77.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 42.009,
+      "end_time": 42.634,
+      "moving": 1,
+      "location": {
+        "heading": 77.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 143.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 42.634,
+      "end_time": 43.444,
+      "moving": 1,
+      "location": {
+        "heading": 143.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 67.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 43.444,
+      "end_time": 44.218,
+      "moving": 1,
+      "location": {
+        "heading": 67.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 92.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 45.869,
+      "end_time": 47.166,
+      "moving": 1,
+      "location": {
+        "heading": 65.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 131.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 47.166,
+      "end_time": 47.834,
+      "moving": 1,
+      "location": {
+        "heading": 131.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 63.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 47.868,
+      "end_time": 49.975,
+      "moving": 1,
+      "location": {
+        "heading": 62.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 82.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 51.988,
+      "end_time": 52.89,
+      "moving": 1,
+      "location": {
+        "heading": 39.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 137.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 52.89,
+      "end_time": 53.425,
+      "moving": 1,
+      "location": {
+        "heading": 137.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 67.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 53.425,
+      "end_time": 54.018,
+      "moving": 1,
+      "location": {
+        "heading": 67.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 133.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 54.018,
+      "end_time": 54.838,
+      "moving": 1,
+      "location": {
+        "heading": 133.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 36.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 57.117,
+      "end_time": 57.978,
+      "moving": 1,
+      "location": {
+        "heading": 59.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 135.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 57.994,
+      "end_time": 59.81,
+      "moving": 1,
+      "location": {
+        "heading": 133.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 17.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 62.568,
+      "end_time": 63.35,
+      "moving": 1,
+      "location": {
+        "heading": 57.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 135.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 63.35,
+      "end_time": 64.113,
+      "moving": 1,
+      "location": {
+        "heading": 135.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 72.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 64.085,
+      "end_time": 64.931,
+      "moving": 1,
+      "location": {
+        "heading": 75.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 137.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 64.931,
+      "end_time": 65.321,
+      "moving": 1,
+      "location": {
+        "heading": 137.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 65.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 65.321,
+      "end_time": 66.087,
+      "moving": 1,
+      "location": {
+        "heading": 65.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 140.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 66.087,
+      "end_time": 67.825,
+      "moving": 1,
+      "location": {
+        "heading": 140.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 10.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 68.033,
+      "end_time": 71.842,
+      "moving": 0,
+      "location": {
+        "heading": 0.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 72.218,
+      "end_time": 74.182,
+      "moving": 1,
+      "location": {
+        "heading": 8.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 56.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 74.182,
+      "end_time": 75.018,
+      "moving": 1,
+      "location": {
+        "heading": 56.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 139.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 75.018,
+      "end_time": 75.922,
+      "moving": 1,
+      "location": {
+        "heading": 139.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 72.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 75.922,
+      "end_time": 76.663,
+      "moving": 1,
+      "location": {
+        "heading": 72.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 129.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 76.663,
+      "end_time": 77.587,
+      "moving": 1,
+      "location": {
+        "heading": 129.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 333.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 77.587,
+      "end_time": 79.783,
+      "moving": 1,
+      "location": {
+        "heading": 333.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 90.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 80.082,
+      "end_time": 82.061,
+      "moving": 1,
+      "location": {
+        "heading": 68.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 132.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 82.061,
+      "end_time": 82.862,
+      "moving": 1,
+      "location": {
+        "heading": 132.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 76.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 82.862,
+      "end_time": 83.729,
+      "moving": 1,
+      "location": {
+        "heading": 76.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 141.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 83.729,
+      "end_time": 84.438,
+      "moving": 1,
+      "location": {
+        "heading": 141.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 62.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 84.438,
+      "end_time": 86.156,
+      "moving": 1,
+      "location": {
+        "heading": 62.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 86.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 86.665,
+      "end_time": 87.56,
+      "moving": 0,
+      "location": {
+        "heading": 71.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 87.56,
+      "end_time": 88.517,
+      "moving": 1,
+      "location": {
+        "heading": 64.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 128.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 88.517,
+      "end_time": 89.272,
+      "moving": 1,
+      "location": {
+        "heading": 128.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 59.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 89.272,
+      "end_time": 90.216,
+      "moving": 1,
+      "location": {
+        "heading": 59.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 153.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 90.216,
+      "end_time": 92.418,
+      "moving": 1,
+      "location": {
+        "heading": 153.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 47.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 93.0,
+      "end_time": 93.884,
+      "moving": 1,
+      "location": {
+        "heading": 62.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 134.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 93.884,
+      "end_time": 94.681,
+      "moving": 1,
+      "location": {
+        "heading": 134.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 57.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 94.681,
+      "end_time": 95.449,
+      "moving": 1,
+      "location": {
+        "heading": 57.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 150.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 95.449,
+      "end_time": 97.6,
+      "moving": 1,
+      "location": {
+        "heading": 150.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 129.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 97.585,
+      "end_time": 98.585,
+      "moving": 1,
+      "location": {
+        "heading": 129.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 78.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 98.585,
+      "end_time": 99.167,
+      "moving": 1,
+      "location": {
+        "heading": 78.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 134.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 99.167,
+      "end_time": 100.322,
+      "moving": 1,
+      "location": {
+        "heading": 134.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 48.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 100.322,
+      "end_time": 100.863,
+      "moving": 1,
+      "location": {
+        "heading": 48.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 150.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 100.863,
+      "end_time": 103.226,
+      "moving": 1,
+      "location": {
+        "heading": 150.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 127.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 104.659,
+      "end_time": 105.434,
+      "moving": 1,
+      "location": {
+        "heading": 138.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 69.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 105.434,
+      "end_time": 106.452,
+      "moving": 1,
+      "location": {
+        "heading": 69.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 130.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 106.452,
+      "end_time": 109.035,
+      "moving": 1,
+      "location": {
+        "heading": 130.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 150.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 110.315,
+      "end_time": 111.027,
+      "moving": 1,
+      "location": {
+        "heading": 141.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 65.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 111.027,
+      "end_time": 111.787,
+      "moving": 1,
+      "location": {
+        "heading": 65.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 149.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 111.787,
+      "end_time": 115.624,
+      "moving": 1,
+      "location": {
+        "heading": 149.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 108.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 117.551,
+      "end_time": 118.358,
+      "moving": 1,
+      "location": {
+        "heading": 138.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 71.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 118.511,
+      "end_time": 119.428,
+      "moving": 1,
+      "location": {
+        "heading": 71.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 108.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 119.889,
+      "end_time": 123.443,
+      "moving": 1,
+      "location": {
+        "heading": 68.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 230.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 124.73,
+      "end_time": 127.056,
+      "moving": 1,
+      "location": {
+        "heading": 229.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 243.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 129.093,
+      "end_time": 130.041,
+      "moving": 1,
+      "location": {
+        "heading": 137.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 82.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 130.852,
+      "end_time": 131.528,
+      "moving": 1,
+      "location": {
+        "heading": 151.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 55.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 131.528,
+      "end_time": 132.003,
+      "moving": 1,
+      "location": {
+        "heading": 55.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 138.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 132.003,
+      "end_time": 136.11,
+      "moving": 1,
+      "location": {
+        "heading": 138.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 54.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 136.87,
+      "end_time": 137.615,
+      "moving": 1,
+      "location": {
+        "heading": 66.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 130.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 137.615,
+      "end_time": 138.051,
+      "moving": 1,
+      "location": {
+        "heading": 130.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 66.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 138.889,
+      "end_time": 139.808,
+      "moving": 1,
+      "location": {
+        "heading": 143.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 50.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 139.808,
+      "end_time": 140.896,
+      "moving": 1,
+      "location": {
+        "heading": 50.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 141.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 140.896,
+      "end_time": 142.012,
+      "moving": 1,
+      "location": {
+        "heading": 141.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 30.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 142.012,
+      "end_time": 143.096,
+      "moving": 1,
+      "location": {
+        "heading": 30.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 141.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 143.096,
+      "end_time": 144.389,
+      "moving": 1,
+      "location": {
+        "heading": 141.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 48.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 144.389,
+      "end_time": 145.112,
+      "moving": 1,
+      "location": {
+        "heading": 48.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 143.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 145.112,
+      "end_time": 146.311,
+      "moving": 1,
+      "location": {
+        "heading": 143.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 51.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 146.311,
+      "end_time": 149.537,
+      "moving": 1,
+      "location": {
+        "heading": 51.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 147.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 149.537,
+      "end_time": 150.551,
+      "moving": 1,
+      "location": {
+        "heading": 147.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 74.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 150.551,
+      "end_time": 151.237,
+      "moving": 1,
+      "location": {
+        "heading": 75.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 147.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 151.237,
+      "end_time": 153.396,
+      "moving": 1,
+      "location": {
+        "heading": 147.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 118.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 154.943,
+      "end_time": 155.719,
+      "moving": 1,
+      "location": {
+        "heading": 133.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 67.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 155.719,
+      "end_time": 156.416,
+      "moving": 1,
+      "location": {
+        "heading": 67.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 144.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 156.416,
+      "end_time": 157.414,
+      "moving": 1,
+      "location": {
+        "heading": 144.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 66.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 157.414,
+      "end_time": 161.335,
+      "moving": 1,
+      "location": {
+        "heading": 66.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 197.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 165.04,
+      "end_time": 168.239,
+      "moving": 1,
+      "location": {
+        "heading": 227.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 136.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 168.239,
+      "end_time": 169.624,
+      "moving": 1,
+      "location": {
+        "heading": 136.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 77.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 169.624,
+      "end_time": 170.345,
+      "moving": 1,
+      "location": {
+        "heading": 77.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 133.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 170.345,
+      "end_time": 171.102,
+      "moving": 1,
+      "location": {
+        "heading": 133.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 79.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 171.102,
+      "end_time": 171.399,
+      "moving": 1,
+      "location": {
+        "heading": 79.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 137.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 171.399,
+      "end_time": 174.593,
+      "moving": 1,
+      "location": {
+        "heading": 137.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 54.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 174.593,
+      "end_time": 175.519,
+      "moving": 1,
+      "location": {
+        "heading": 54.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 141.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 175.519,
+      "end_time": 178.307,
+      "moving": 1,
+      "location": {
+        "heading": 141.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 118.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 177.871,
+      "end_time": 180.56,
+      "moving": 1,
+      "location": {
+        "heading": 132.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 67.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 180.56,
+      "end_time": 181.187,
+      "moving": 1,
+      "location": {
+        "heading": 67.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 139.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 181.187,
+      "end_time": 181.746,
+      "moving": 1,
+      "location": {
+        "heading": 139.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 57.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 181.746,
+      "end_time": 182.349,
+      "moving": 1,
+      "location": {
+        "heading": 57.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 137.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 182.349,
+      "end_time": 183.256,
+      "moving": 1,
+      "location": {
+        "heading": 137.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 45.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 183.256,
+      "end_time": 185.955,
+      "moving": 1,
+      "location": {
+        "heading": 45.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 136.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 186.856,
+      "end_time": 187.809,
+      "moving": 1,
+      "location": {
+        "heading": 132.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 72.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 187.809,
+      "end_time": 188.653,
+      "moving": 1,
+      "location": {
+        "heading": 72.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 139.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 188.653,
+      "end_time": 189.967,
+      "moving": 1,
+      "location": {
+        "heading": 139.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 66.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 191.021,
+      "end_time": 191.747,
+      "moving": 1,
+      "location": {
+        "heading": 151.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 58.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 191.747,
+      "end_time": 192.583,
+      "moving": 1,
+      "location": {
+        "heading": 58.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 150.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 192.583,
+      "end_time": 193.103,
+      "moving": 1,
+      "location": {
+        "heading": 150.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 60.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 197.267,
+      "end_time": 198.123,
+      "moving": 1,
+      "location": {
+        "heading": 53.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 147.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 198.123,
+      "end_time": 203.355,
+      "moving": 1,
+      "location": {
+        "heading": 147.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 30.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 204.147,
+      "end_time": 205.009,
+      "moving": 1,
+      "location": {
+        "heading": 44.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 135.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 205.009,
+      "end_time": 205.679,
+      "moving": 1,
+      "location": {
+        "heading": 135.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 72.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 205.679,
+      "end_time": 206.342,
+      "moving": 1,
+      "location": {
+        "heading": 72.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 143.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 206.342,
+      "end_time": 207.157,
+      "moving": 1,
+      "location": {
+        "heading": 143.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 73.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 207.157,
+      "end_time": 207.794,
+      "moving": 1,
+      "location": {
+        "heading": 73.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 146.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 207.794,
+      "end_time": 208.781,
+      "moving": 1,
+      "location": {
+        "heading": 146.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 69.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 208.781,
+      "end_time": 210.462,
+      "moving": 1,
+      "location": {
+        "heading": 69.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 150.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 210.462,
+      "end_time": 211.428,
+      "moving": 1,
+      "location": {
+        "heading": 150.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 57.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 211.428,
+      "end_time": 212.192,
+      "moving": 1,
+      "location": {
+        "heading": 57.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 146.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 212.192,
+      "end_time": 213.406,
+      "moving": 1,
+      "location": {
+        "heading": 146.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 60.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 215.143,
+      "end_time": 216.362,
+      "moving": 1,
+      "location": {
+        "heading": 53.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 129.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 216.362,
+      "end_time": 217.009,
+      "moving": 1,
+      "location": {
+        "heading": 129.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 66.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 217.009,
+      "end_time": 217.867,
+      "moving": 1,
+      "location": {
+        "heading": 66.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 147.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 217.867,
+      "end_time": 218.822,
+      "moving": 1,
+      "location": {
+        "heading": 147.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 75.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 218.822,
+      "end_time": 219.471,
+      "moving": 1,
+      "location": {
+        "heading": 75.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 137.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 219.471,
+      "end_time": 220.382,
+      "moving": 1,
+      "location": {
+        "heading": 137.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 58.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 220.382,
+      "end_time": 221.166,
+      "moving": 1,
+      "location": {
+        "heading": 58.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 151.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 221.166,
+      "end_time": 222.12,
+      "moving": 1,
+      "location": {
+        "heading": 151.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 53.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 222.12,
+      "end_time": 223.017,
+      "moving": 1,
+      "location": {
+        "heading": 53.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 151.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 223.017,
+      "end_time": 224.322,
+      "moving": 1,
+      "location": {
+        "heading": 151.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 54.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 224.322,
+      "end_time": 225.239,
+      "moving": 1,
+      "location": {
+        "heading": 54.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 142.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 225.239,
+      "end_time": 226.059,
+      "moving": 1,
+      "location": {
+        "heading": 142.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 61.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 226.059,
+      "end_time": 226.324,
+      "moving": 1,
+      "location": {
+        "heading": 61.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 146.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 226.324,
+      "end_time": 227.144,
+      "moving": 1,
+      "location": {
+        "heading": 147.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 54.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 227.144,
+      "end_time": 231.785,
+      "moving": 1,
+      "location": {
+        "heading": 54.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 116.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 234.605,
+      "end_time": 237.934,
+      "moving": 1,
+      "location": {
+        "heading": 76.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 59.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 237.934,
+      "end_time": 238.533,
+      "moving": 1,
+      "location": {
+        "heading": 138.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 67.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 238.533,
+      "end_time": 239.4,
+      "moving": 1,
+      "location": {
+        "heading": 67.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 131.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 239.4,
+      "end_time": 239.904,
+      "moving": 1,
+      "location": {
+        "heading": 131.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 67.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 239.904,
+      "end_time": 241.715,
+      "moving": 1,
+      "location": {
+        "heading": 67.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 67.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 242.243,
+      "end_time": 243.395,
+      "moving": 1,
+      "location": {
+        "heading": 59.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 136.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 243.802,
+      "end_time": 245.713,
+      "moving": 1,
+      "location": {
+        "heading": 52.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 181.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 248.629,
+      "end_time": 249.495,
+      "moving": 1,
+      "location": {
+        "heading": 153.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 63.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 249.495,
+      "end_time": 250.194,
+      "moving": 1,
+      "location": {
+        "heading": 63.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 144.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 250.194,
+      "end_time": 250.907,
+      "moving": 1,
+      "location": {
+        "heading": 145.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 59.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 250.907,
+      "end_time": 254.818,
+      "moving": 1,
+      "location": {
+        "heading": 59.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 117.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 255.826,
+      "end_time": 259.437,
+      "moving": 1,
+      "location": {
+        "heading": 125.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 130.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 259.437,
+      "end_time": 260.66,
+      "moving": 1,
+      "location": {
+        "heading": 130.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 66.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 260.66,
+      "end_time": 261.655,
+      "moving": 1,
+      "location": {
+        "heading": 66.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 138.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 261.655,
+      "end_time": 262.516,
+      "moving": 1,
+      "location": {
+        "heading": 138.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 62.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 262.516,
+      "end_time": 263.586,
+      "moving": 1,
+      "location": {
+        "heading": 62.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 42.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 269.149,
+      "end_time": 274.142,
+      "moving": 1,
+      "location": {
+        "heading": 61.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 212.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 274.558,
+      "end_time": 278.86,
+      "moving": 1,
+      "location": {
+        "heading": 209.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 136.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 278.86,
+      "end_time": 279.915,
+      "moving": 1,
+      "location": {
+        "heading": 137.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 75.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 279.915,
+      "end_time": 280.406,
+      "moving": 1,
+      "location": {
+        "heading": 75.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 129.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 281.148,
+      "end_time": 281.793,
+      "moving": 1,
+      "location": {
+        "heading": 65.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 141.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 281.793,
+      "end_time": 284.349,
+      "moving": 1,
+      "location": {
+        "heading": 141.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 113.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 286.115,
+      "end_time": 287.395,
+      "moving": 1,
+      "location": {
+        "heading": 143.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 72.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 287.395,
+      "end_time": 289.124,
+      "moving": 1,
+      "location": {
+        "heading": 72.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 81.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 289.963,
+      "end_time": 292.777,
+      "moving": 1,
+      "location": {
+        "heading": 66.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 82.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 294.283,
+      "end_time": 299.125,
+      "moving": 1,
+      "location": {
+        "heading": 64.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 121.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 301.049,
+      "end_time": 302.336,
+      "moving": 1,
+      "location": {
+        "heading": 137.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 78.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 302.336,
+      "end_time": 303.114,
+      "moving": 1,
+      "location": {
+        "heading": 78.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 147.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 303.114,
+      "end_time": 303.582,
+      "moving": 1,
+      "location": {
+        "heading": 147.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 53.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 304.339,
+      "end_time": 305.283,
+      "moving": 1,
+      "location": {
+        "heading": 149.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 43.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 305.283,
+      "end_time": 309.31,
+      "moving": 1,
+      "location": {
+        "heading": 43.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 137.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 309.31,
+      "end_time": 310.99,
+      "moving": 1,
+      "location": {
+        "heading": 136.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 69.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 310.99,
+      "end_time": 312.391,
+      "moving": 1,
+      "location": {
+        "heading": 69.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 129.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 312.391,
+      "end_time": 314.06,
+      "moving": 1,
+      "location": {
+        "heading": 129.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 33.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 314.868,
+      "end_time": 315.45,
+      "moving": 1,
+      "location": {
+        "heading": 53.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 150.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 315.45,
+      "end_time": 319.396,
+      "moving": 1,
+      "location": {
+        "heading": 150.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 8.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 320.611,
+      "end_time": 321.632,
+      "moving": 1,
+      "location": {
+        "heading": 44.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 138.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 321.708,
+      "end_time": 328.177,
+      "moving": 1,
+      "location": {
+        "heading": 140.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 56.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 328.177,
+      "end_time": 329.002,
+      "moving": 1,
+      "location": {
+        "heading": 56.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 137.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 329.002,
+      "end_time": 329.731,
+      "moving": 1,
+      "location": {
+        "heading": 137.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 70.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 329.731,
+      "end_time": 330.519,
+      "moving": 1,
+      "location": {
+        "heading": 70.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 141.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 330.519,
+      "end_time": 331.115,
+      "moving": 1,
+      "location": {
+        "heading": 141.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 45.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 331.115,
+      "end_time": 334.5,
+      "moving": 1,
+      "location": {
+        "heading": 45.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 46.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 335.29,
+      "end_time": 336.117,
+      "moving": 1,
+      "location": {
+        "heading": 61.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 134.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 336.117,
+      "end_time": 336.685,
+      "moving": 1,
+      "location": {
+        "heading": 134.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 69.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 336.685,
+      "end_time": 339.045,
+      "moving": 1,
+      "location": {
+        "heading": 69.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 84.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 339.938,
+      "end_time": 341.086,
+      "moving": 1,
+      "location": {
+        "heading": 60.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 148.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 341.086,
+      "end_time": 341.17,
+      "moving": 1,
+      "location": {
+        "heading": 148.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 106.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 341.17,
+      "end_time": 343.713,
+      "moving": 1,
+      "location": {
+        "heading": 106.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 161.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 344.613,
+      "end_time": 345.808,
+      "moving": 1,
+      "location": {
+        "heading": 142.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 78.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 345.808,
+      "end_time": 346.512,
+      "moving": 1,
+      "location": {
+        "heading": 78.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 154.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 346.512,
+      "end_time": 346.944,
+      "moving": 1,
+      "location": {
+        "heading": 154.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 62.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 346.944,
+      "end_time": 347.721,
+      "moving": 1,
+      "location": {
+        "heading": 62.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 151.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 347.891,
+      "end_time": 349.513,
+      "moving": 1,
+      "location": {
+        "heading": 149.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 59.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 351.895,
+      "end_time": 352.998,
+      "moving": 1,
+      "location": {
+        "heading": 64.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 131.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 353.626,
+      "end_time": 354.245,
+      "moving": 1,
+      "location": {
+        "heading": 72.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 139.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 354.245,
+      "end_time": 355.179,
+      "moving": 1,
+      "location": {
+        "heading": 139.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 54.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 355.104,
+      "end_time": 361.605,
+      "moving": 1,
+      "location": {
+        "heading": 52.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 98.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 362.967,
+      "end_time": 372.323,
+      "moving": 1,
+      "location": {
+        "heading": 68.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 45.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 372.323,
+      "end_time": 372.928,
+      "moving": 1,
+      "location": {
+        "heading": 54.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 137.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 372.928,
+      "end_time": 376.463,
+      "moving": 1,
+      "location": {
+        "heading": 137.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 77.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 377.343,
+      "end_time": 378.393,
+      "moving": 1,
+      "location": {
+        "heading": 61.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 133.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 378.393,
+      "end_time": 379.11,
+      "moving": 1,
+      "location": {
+        "heading": 133.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 74.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 379.11,
+      "end_time": 379.613,
+      "moving": 1,
+      "location": {
+        "heading": 74.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 129.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 379.613,
+      "end_time": 380.14,
+      "moving": 1,
+      "location": {
+        "heading": 129.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 62.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 380.14,
+      "end_time": 381.157,
+      "moving": 1,
+      "location": {
+        "heading": 62.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 149.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 381.157,
+      "end_time": 381.952,
+      "moving": 1,
+      "location": {
+        "heading": 149.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 61.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 381.952,
+      "end_time": 385.537,
+      "moving": 1,
+      "location": {
+        "heading": 61.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 130.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 386.416,
+      "end_time": 387.564,
+      "moving": 1,
+      "location": {
+        "heading": 138.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 78.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 387.564,
+      "end_time": 388.769,
+      "moving": 1,
+      "location": {
+        "heading": 78.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 83.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 389.566,
+      "end_time": 390.698,
+      "moving": 1,
+      "location": {
+        "heading": 60.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 141.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 390.698,
+      "end_time": 391.516,
+      "moving": 1,
+      "location": {
+        "heading": 141.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 71.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 391.516,
+      "end_time": 392.318,
+      "moving": 1,
+      "location": {
+        "heading": 71.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 142.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 392.318,
+      "end_time": 393.197,
+      "moving": 1,
+      "location": {
+        "heading": 142.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 52.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 397.125,
+      "end_time": 398.252,
+      "moving": 1,
+      "location": {
+        "heading": 58.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 150.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 398.252,
+      "end_time": 399.026,
+      "moving": 1,
+      "location": {
+        "heading": 150.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 75.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 399.026,
+      "end_time": 407.416,
+      "moving": 1,
+      "location": {
+        "heading": 75.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 251.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 412.387,
+      "end_time": 414.017,
+      "moving": 1,
+      "location": {
+        "heading": 129.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 68.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 414.017,
+      "end_time": 414.566,
+      "moving": 1,
+      "location": {
+        "heading": 68.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 143.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 414.566,
+      "end_time": 415.239,
+      "moving": 1,
+      "location": {
+        "heading": 143.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 80.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 415.239,
+      "end_time": 415.717,
+      "moving": 1,
+      "location": {
+        "heading": 80.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 143.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 416.57,
+      "end_time": 418.335,
+      "moving": 1,
+      "location": {
+        "heading": 50.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 60.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 418.352,
+      "end_time": 419.041,
+      "moving": 1,
+      "location": {
+        "heading": 53.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 132.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 419.041,
+      "end_time": 419.846,
+      "moving": 1,
+      "location": {
+        "heading": 132.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 49.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 419.846,
+      "end_time": 421.527,
+      "moving": 1,
+      "location": {
+        "heading": 49.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 147.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 422.168,
+      "end_time": 424.063,
+      "moving": 1,
+      "location": {
+        "heading": 150.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 158.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "human_vocalization",
+      "start_time": 422.946,
+      "end_time": 428.141,
+      "moving": 0,
+      "location": {
+        "heading": 157.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 428.141,
+      "end_time": 429.353,
+      "moving": 1,
+      "location": {
+        "heading": 140.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 74.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 429.353,
+      "end_time": 429.858,
+      "moving": 1,
+      "location": {
+        "heading": 74.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 140.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 429.858,
+      "end_time": 430.728,
+      "moving": 1,
+      "location": {
+        "heading": 140.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 74.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 430.728,
+      "end_time": 431.331,
+      "moving": 1,
+      "location": {
+        "heading": 74.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 144.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 432.133,
+      "end_time": 433.0,
+      "moving": 1,
+      "location": {
+        "heading": 52.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 148.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 433.0,
+      "end_time": 434.004,
+      "moving": 1,
+      "location": {
+        "heading": 148.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 56.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 434.004,
+      "end_time": 434.837,
+      "moving": 1,
+      "location": {
+        "heading": 56.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 152.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 434.837,
+      "end_time": 435.918,
+      "moving": 1,
+      "location": {
+        "heading": 152.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 45.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 435.918,
+      "end_time": 436.4,
+      "moving": 1,
+      "location": {
+        "heading": 45.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 145.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 436.4,
+      "end_time": 437.235,
+      "moving": 1,
+      "location": {
+        "heading": 145.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 51.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 437.235,
+      "end_time": 439.821,
+      "moving": 1,
+      "location": {
+        "heading": 51.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 166.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 440.301,
+      "end_time": 441.63,
+      "moving": 1,
+      "location": {
+        "heading": 152.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 59.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 441.63,
+      "end_time": 442.363,
+      "moving": 1,
+      "location": {
+        "heading": 59.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 137.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 443.38,
+      "end_time": 447.37,
+      "moving": 1,
+      "location": {
+        "heading": 54.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 147.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 447.37,
+      "end_time": 448.583,
+      "moving": 1,
+      "location": {
+        "heading": 147.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 74.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 448.583,
+      "end_time": 449.363,
+      "moving": 1,
+      "location": {
+        "heading": 74.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 140.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 449.025,
+      "end_time": 450.221,
+      "moving": 1,
+      "location": {
+        "heading": 140.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 51.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 450.221,
+      "end_time": 451.112,
+      "moving": 1,
+      "location": {
+        "heading": 51.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 145.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 451.112,
+      "end_time": 452.243,
+      "moving": 1,
+      "location": {
+        "heading": 145.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 58.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 452.243,
+      "end_time": 456.027,
+      "moving": 1,
+      "location": {
+        "heading": 58.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 158.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 456.027,
+      "end_time": 457.149,
+      "moving": 1,
+      "location": {
+        "heading": 157.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 73.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 457.149,
+      "end_time": 457.73,
+      "moving": 1,
+      "location": {
+        "heading": 73.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 146.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 457.73,
+      "end_time": 458.927,
+      "moving": 1,
+      "location": {
+        "heading": 146.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 56.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 458.927,
+      "end_time": 459.546,
+      "moving": 1,
+      "location": {
+        "heading": 56.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 156.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 459.546,
+      "end_time": 460.482,
+      "moving": 1,
+      "location": {
+        "heading": 156.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 54.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 460.482,
+      "end_time": 461.346,
+      "moving": 1,
+      "location": {
+        "heading": 54.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 152.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 461.346,
+      "end_time": 463.235,
+      "moving": 1,
+      "location": {
+        "heading": 152.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 48.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 463.235,
+      "end_time": 464.232,
+      "moving": 1,
+      "location": {
+        "heading": 48.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 127.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 464.232,
+      "end_time": 465.035,
+      "moving": 1,
+      "location": {
+        "heading": 127.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 64.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 465.035,
+      "end_time": 467.217,
+      "moving": 1,
+      "location": {
+        "heading": 64.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 65.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 467.217,
+      "end_time": 468.006,
+      "moving": 1,
+      "location": {
+        "heading": 54.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 139.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 468.006,
+      "end_time": 468.82,
+      "moving": 1,
+      "location": {
+        "heading": 139.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 71.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 468.82,
+      "end_time": 469.43,
+      "moving": 1,
+      "location": {
+        "heading": 71.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 137.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 469.43,
+      "end_time": 470.314,
+      "moving": 1,
+      "location": {
+        "heading": 137.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 53.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 470.314,
+      "end_time": 471.1,
+      "moving": 1,
+      "location": {
+        "heading": 53.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 141.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 471.1,
+      "end_time": 473.849,
+      "moving": 1,
+      "location": {
+        "heading": 141.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 45.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 473.849,
+      "end_time": 475.013,
+      "moving": 1,
+      "location": {
+        "heading": 45.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 146.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 475.013,
+      "end_time": 475.743,
+      "moving": 1,
+      "location": {
+        "heading": 146.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 75.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 475.743,
+      "end_time": 476.375,
+      "moving": 1,
+      "location": {
+        "heading": 75.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 140.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 476.375,
+      "end_time": 477.374,
+      "moving": 1,
+      "location": {
+        "heading": 140.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 79.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 477.374,
+      "end_time": 478.685,
+      "moving": 1,
+      "location": {
+        "heading": 79.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 86.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 480.803,
+      "end_time": 482.514,
+      "moving": 1,
+      "location": {
+        "heading": 71.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 128.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 482.514,
+      "end_time": 483.101,
+      "moving": 1,
+      "location": {
+        "heading": 128.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 78.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 483.101,
+      "end_time": 486.871,
+      "moving": 1,
+      "location": {
+        "heading": 78.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 147.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 487.592,
+      "end_time": 488.715,
+      "moving": 1,
+      "location": {
+        "heading": 147.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 58.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 488.715,
+      "end_time": 489.506,
+      "moving": 1,
+      "location": {
+        "heading": 58.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 150.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 489.506,
+      "end_time": 490.316,
+      "moving": 1,
+      "location": {
+        "heading": 150.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 52.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 490.316,
+      "end_time": 491.558,
+      "moving": 1,
+      "location": {
+        "heading": 52.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 167.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 491.558,
+      "end_time": 492.122,
+      "moving": 1,
+      "location": {
+        "heading": 167.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 58.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 492.122,
+      "end_time": 494.474,
+      "moving": 1,
+      "location": {
+        "heading": 58.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 47.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 495.981,
+      "end_time": 496.662,
+      "moving": 1,
+      "location": {
+        "heading": 64.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 138.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 496.662,
+      "end_time": 497.087,
+      "moving": 1,
+      "location": {
+        "heading": 138.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 68.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 497.087,
+      "end_time": 497.576,
+      "moving": 1,
+      "location": {
+        "heading": 68.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 146.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 497.576,
+      "end_time": 498.344,
+      "moving": 1,
+      "location": {
+        "heading": 146.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 47.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 498.344,
+      "end_time": 499.109,
+      "moving": 1,
+      "location": {
+        "heading": 47.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 144.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 499.109,
+      "end_time": 506.437,
+      "moving": 1,
+      "location": {
+        "heading": 144.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 333.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 511.35,
+      "end_time": 512.723,
+      "moving": 1,
+      "location": {
+        "heading": 56.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 117.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 512.723,
+      "end_time": 513.352,
+      "moving": 1,
+      "location": {
+        "heading": 117.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 70.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    },
+    {
+      "event_name": "ball",
+      "start_time": 513.352,
+      "end_time": 515.819,
+      "moving": 1,
+      "location": {
+        "heading": 70.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "location_end": {
+        "heading": 77.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T23:43:53.840397"
+    }
+  ],
+  "aligned": true,
+  "aligned_audio": "aligned_foa.wav",
+  "aligned_video": "aligned_preview.mp4",
+  "aligned_duration": 516.188,
+  "pruned_to_duration": true,
+  "coord_system": "front_x_left_y_up_z"
+}

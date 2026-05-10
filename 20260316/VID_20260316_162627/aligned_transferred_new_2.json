@@ -1,0 +1,1256 @@
+{
+  "scene": "square",
+  "detailed": 0,
+  "audio_path": "preview.mp4",
+  "audio_time": "20260316-162628",
+  "video_time": "20260316-162627",
+  "annotations": [
+    {
+      "event_id": 2,
+      "event_name": "talking",
+      "start_time": 0.0,
+      "end_time": 1.04,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 0.0,
+      "end_time": 3.338,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 5.031,
+      "end_time": 7.63,
+      "moving": 1,
+      "location": {
+        "heading": 180.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 45.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 9.218,
+      "end_time": 13.041,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 14.162,
+      "end_time": 16.72,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 22.754,
+      "end_time": 26.94,
+      "moving": 0,
+      "location": {
+        "heading": 182.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 30.992,
+      "end_time": 35.716,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 37.983,
+      "end_time": 42.275,
+      "moving": 0,
+      "location": {
+        "heading": 180.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 46.773,
+      "end_time": 53.31,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 55.84,
+      "end_time": 59.65,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 63.344,
+      "end_time": 69.939,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 71.266,
+      "end_time": 73.634,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 76.136,
+      "end_time": 78.671,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 85.955,
+      "end_time": 90.758,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 104.144,
+      "end_time": 106.61,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 109.358,
+      "end_time": 111.901,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 111.901,
+      "end_time": 114.916,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 114.916,
+      "end_time": 121.602,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 124.283,
+      "end_time": 128.67,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 128.67,
+      "end_time": 131.155,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 131.155,
+      "end_time": 133.344,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 133.344,
+      "end_time": 135.72,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 135.72,
+      "end_time": 138.738,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 138.738,
+      "end_time": 139.471,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 139.471,
+      "end_time": 144.49,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 146.451,
+      "end_time": 151.522,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 151.522,
+      "end_time": 163.117,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 163.499,
+      "end_time": 177.526,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 177.526,
+      "end_time": 181.813,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 181.813,
+      "end_time": 186.139,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 186.139,
+      "end_time": 193.178,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 194.494,
+      "end_time": 202.202,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 206.86,
+      "end_time": 222.497,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 224.149,
+      "end_time": 228.274,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 238.065,
+      "end_time": 242.392,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 243.381,
+      "end_time": 244.207,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 244.207,
+      "end_time": 249.862,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 254.86,
+      "end_time": 260.34,
+      "moving": 0,
+      "location": {
+        "heading": 238.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 265.672,
+      "end_time": 266.746,
+      "moving": 0,
+      "location": {
+        "heading": 233.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 266.746,
+      "end_time": 291.023,
+      "moving": 0,
+      "location": {
+        "heading": 233.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 291.281,
+      "end_time": 299.467,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 299.467,
+      "end_time": 306.92,
+      "moving": 0,
+      "location": {
+        "heading": 184.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 306.92,
+      "end_time": 311.211,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 313.352,
+      "end_time": 317.187,
+      "moving": 0,
+      "location": {
+        "heading": 186.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 317.109,
+      "end_time": 320.508,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 324.449,
+      "end_time": 327.87,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 327.87,
+      "end_time": 331.064,
+      "moving": 0,
+      "location": {
+        "heading": 183.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 333.668,
+      "end_time": 341.417,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 344.817,
+      "end_time": 348.187,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 352.07,
+      "end_time": 354.798,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 355.633,
+      "end_time": 365.579,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 365.579,
+      "end_time": 367.061,
+      "moving": 0,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 8.688,
+      "end_time": 10.798,
+      "moving": 0,
+      "location": {
+        "heading": 99.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 20.957,
+      "end_time": 23.671,
+      "moving": 0,
+      "location": {
+        "heading": 99.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "packing",
+      "start_time": 14.105,
+      "end_time": 22.29,
+      "moving": 0,
+      "location": {
+        "heading": 170.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 23.094,
+      "end_time": 28.478,
+      "moving": 1,
+      "location": {
+        "heading": 163.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 146.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "packing",
+      "start_time": 36.398,
+      "end_time": 45.834,
+      "moving": 0,
+      "location": {
+        "heading": 170.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "packing",
+      "start_time": 54.03,
+      "end_time": 78.473,
+      "moving": 0,
+      "location": {
+        "heading": 170.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 52.433,
+      "end_time": 75.766,
+      "moving": 0,
+      "location": {
+        "heading": 99.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 78.096,
+      "end_time": 81.043,
+      "moving": 0,
+      "location": {
+        "heading": 99.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "packing",
+      "start_time": 90.092,
+      "end_time": 108.384,
+      "moving": 0,
+      "location": {
+        "heading": 170.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 108.384,
+      "end_time": 117.461,
+      "moving": 1,
+      "location": {
+        "heading": 152.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 76.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 119.934,
+      "end_time": 127.844,
+      "moving": 1,
+      "location": {
+        "heading": 82.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 119.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "music",
+      "start_time": 92.776,
+      "end_time": 113.97,
+      "moving": 0,
+      "location": {
+        "heading": 177.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "music",
+      "start_time": 117.817,
+      "end_time": 159.578,
+      "moving": 0,
+      "location": {
+        "heading": 177.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 157.069,
+      "end_time": 168.244,
+      "moving": 1,
+      "location": {
+        "heading": 147.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 49.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 189.298,
+      "end_time": 194.667,
+      "moving": 1,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 151.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 195.148,
+      "end_time": 222.152,
+      "moving": 0,
+      "location": {
+        "heading": 237.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 228.846,
+      "end_time": 238.18,
+      "moving": 1,
+      "location": {
+        "heading": 108.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 46.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "music",
+      "start_time": 287.942,
+      "end_time": 330.523,
+      "moving": 0,
+      "location": {
+        "heading": 183.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 333.246,
+      "end_time": 340.442,
+      "moving": 1,
+      "location": {
+        "heading": 106.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 182.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 339.356,
+      "end_time": 349.416,
+      "moving": 0,
+      "location": {
+        "heading": 99.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "music",
+      "start_time": 352.91,
+      "end_time": 382.416,
+      "moving": 0,
+      "location": {
+        "heading": 183.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 373.633,
+      "end_time": 380.795,
+      "moving": 1,
+      "location": {
+        "heading": 105.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 46.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 391.714,
+      "end_time": 398.436,
+      "moving": 1,
+      "location": {
+        "heading": 172.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 147.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 397.486,
+      "end_time": 404.863,
+      "moving": 0,
+      "location": {
+        "heading": 99.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 403.589,
+      "end_time": 413.115,
+      "moving": 1,
+      "location": {
+        "heading": 146.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 93.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "music",
+      "start_time": 416.492,
+      "end_time": 524.0,
+      "moving": 0,
+      "location": {
+        "heading": 183.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 518.37,
+      "end_time": 521.229,
+      "moving": 1,
+      "location": {
+        "heading": 46.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 77.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "human_vocalization",
+      "start_time": 454.156,
+      "end_time": 464.04,
+      "moving": 0,
+      "location": {
+        "heading": 67.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 483.48,
+      "end_time": 492.411,
+      "moving": 0,
+      "location": {
+        "heading": 99.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 498.372,
+      "end_time": 502.539,
+      "moving": 1,
+      "location": {
+        "heading": 101.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 46.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 501.159,
+      "end_time": 505.019,
+      "moving": 0,
+      "location": {
+        "heading": 176.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-17T21:25:41.413872"
+    }
+  ],
+  "aligned": true,
+  "aligned_audio": "aligned_foa.wav",
+  "aligned_video": "aligned_preview.mp4",
+  "aligned_duration": 524.905,
+  "pruned_to_duration": true,
+  "coord_system": "front_x_left_y_up_z"
+}

@@ -1,0 +1,1451 @@
+{
+  "scene": "subway",
+  "detailed": 0,
+  "audio_path": "preview.mp4",
+  "audio_time": "20260323-214349",
+  "video_time": "20260323-214348",
+  "xyz_location": [
+    {
+      "event_id": 1,
+      "name": "lefttrain/whistle",
+      "position": [
+        -4.0,
+        -10.0,
+        1.5
+      ],
+      "position_rel": [
+        -4.0,
+        -10.0,
+        1.5
+      ]
+    },
+    {
+      "event_id": 2,
+      "name": "righttrain/whistle",
+      "position": [
+        6.0,
+        -10.0,
+        1.5
+      ],
+      "position_rel": [
+        6.0,
+        -10.0,
+        1.5
+      ]
+    },
+    {
+      "event_id": 3,
+      "name": "leftbroadcasting",
+      "position": [
+        -4.0,
+        -10.0,
+        5
+      ],
+      "position_rel": [
+        -4.0,
+        -10.0,
+        5
+      ]
+    },
+    {
+      "event_id": 4,
+      "name": "rightbroadcasting",
+      "position": [
+        6.0,
+        -10.0,
+        5
+      ],
+      "position_rel": [
+        6.0,
+        -10.0,
+        5
+      ]
+    }
+  ],
+  "listener": {
+    "position": [
+      0.0,
+      0.0,
+      0
+    ],
+    "orientation": [
+      0,
+      0,
+      0
+    ],
+    "position_rel": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "orientation_rel": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "annotations": [
+    {
+      "event_name": "speech",
+      "start_time": 4.399,
+      "end_time": 20.234,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "0",
+        "left_right": "0",
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 29.346,
+      "end_time": 43.274,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "0",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 41.887,
+      "end_time": 64.4,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "0",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 65.428,
+      "end_time": 91.803,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "0",
+        "left_right": "0",
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 104.862,
+      "end_time": 125.844,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "back",
+        "left_right": "0",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 125.844,
+      "end_time": 138.916,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "0",
+        "left_right": "0",
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 135.494,
+      "end_time": 171.588,
+      "moving": 0,
+      "location": {
+        "xyz_name": "leftbroadcasting",
+        "position": [
+          -4.0,
+          -10.0,
+          5
+        ],
+        "position_rel": [
+          -4.0,
+          -10.0,
+          5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "train",
+      "start_time": 124.012,
+      "end_time": 178.357,
+      "moving": 0,
+      "location": {
+        "xyz_name": "lefttrain/whistle",
+        "position": [
+          -4.0,
+          -10.0,
+          1.5
+        ],
+        "position_rel": [
+          -4.0,
+          -10.0,
+          1.5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 88.916,
+      "end_time": 102.357,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "0",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 182.229,
+      "end_time": 186.414,
+      "moving": 0,
+      "location": {
+        "xyz_name": "lefttrain/whistle",
+        "position": [
+          -4.0,
+          -10.0,
+          1.5
+        ],
+        "position_rel": [
+          -4.0,
+          -10.0,
+          1.5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 182.955,
+      "end_time": 189.469,
+      "moving": 0,
+      "location": {
+        "xyz_name": "leftbroadcasting",
+        "position": [
+          -4.0,
+          -10.0,
+          5
+        ],
+        "position_rel": [
+          -4.0,
+          -10.0,
+          5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 209.152,
+      "end_time": 213.028,
+      "moving": 0,
+      "location": {
+        "xyz_name": "lefttrain/whistle",
+        "position": [
+          -4.0,
+          -10.0,
+          1.5
+        ],
+        "position_rel": [
+          -4.0,
+          -10.0,
+          1.5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 209.352,
+      "end_time": 235.598,
+      "moving": 0,
+      "location": {
+        "xyz_name": "rightbroadcasting",
+        "position": [
+          6.0,
+          -10.0,
+          5
+        ],
+        "position_rel": [
+          6.0,
+          -10.0,
+          5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 245.387,
+      "end_time": 262.53,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "0",
+        "left_right": "0",
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 255.636,
+      "end_time": 258.356,
+      "moving": 0,
+      "location": {
+        "xyz_name": "righttrain/whistle",
+        "position": [
+          6.0,
+          -10.0,
+          1.5
+        ],
+        "position_rel": [
+          6.0,
+          -10.0,
+          1.5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 255.502,
+      "end_time": 262.636,
+      "moving": 0,
+      "location": {
+        "xyz_name": "rightbroadcasting",
+        "position": [
+          6.0,
+          -10.0,
+          5
+        ],
+        "position_rel": [
+          6.0,
+          -10.0,
+          5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 268.508,
+      "end_time": 274.889,
+      "moving": 1,
+      "location": {
+        "heading": 323.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 343.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 278.595,
+      "end_time": 286.031,
+      "moving": 0,
+      "location": {
+        "xyz_name": "righttrain/whistle",
+        "position": [
+          6.0,
+          -10.0,
+          1.5
+        ],
+        "position_rel": [
+          6.0,
+          -10.0,
+          1.5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "train",
+      "start_time": 218.843,
+      "end_time": 283.171,
+      "moving": 0,
+      "location": {
+        "xyz_name": "righttrain/whistle",
+        "position": [
+          6.0,
+          -10.0,
+          1.5
+        ],
+        "position_rel": [
+          6.0,
+          -10.0,
+          1.5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 318.942,
+      "end_time": 331.538,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "0",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "train",
+      "start_time": 299.0,
+      "end_time": 355.522,
+      "moving": 0,
+      "location": {
+        "xyz_name": "righttrain/whistle",
+        "position": [
+          6.0,
+          -10.0,
+          1.5
+        ],
+        "position_rel": [
+          6.0,
+          -10.0,
+          1.5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 333.737,
+      "end_time": 356.953,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "0",
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 365.391,
+      "end_time": 381.844,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "0",
+        "left_right": "0",
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 384.523,
+      "end_time": 390.499,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "0",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "music",
+      "start_time": 354.301,
+      "end_time": 400.656,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "0",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 403.192,
+      "end_time": 444.285,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "0",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 446.285,
+      "end_time": 485.294,
+      "moving": 0,
+      "location": {
+        "xyz_name": "leftbroadcasting",
+        "position": [
+          -4.0,
+          -10.0,
+          5
+        ],
+        "position_rel": [
+          -4.0,
+          -10.0,
+          5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 492.697,
+      "end_time": 496.709,
+      "moving": 0,
+      "location": {
+        "xyz_name": "lefttrain/whistle",
+        "position": [
+          -4.0,
+          -10.0,
+          1.5
+        ],
+        "position_rel": [
+          -4.0,
+          -10.0,
+          1.5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 485.294,
+      "end_time": 494.177,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "0",
+        "left_right": "0",
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 492.177,
+      "end_time": 500.258,
+      "moving": 0,
+      "location": {
+        "xyz_name": "leftbroadcasting",
+        "position": [
+          -4.0,
+          -10.0,
+          5
+        ],
+        "position_rel": [
+          -4.0,
+          -10.0,
+          5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 513.075,
+      "end_time": 518.015,
+      "moving": 0,
+      "location": {
+        "xyz_name": "lefttrain/whistle",
+        "position": [
+          -4.0,
+          -10.0,
+          1.5
+        ],
+        "position_rel": [
+          -4.0,
+          -10.0,
+          1.5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "train",
+      "start_time": 435.487,
+      "end_time": 490.0,
+      "moving": 0,
+      "location": {
+        "xyz_name": "lefttrain/whistle",
+        "position": [
+          -4.0,
+          -10.0,
+          1.5
+        ],
+        "position_rel": [
+          -4.0,
+          -10.0,
+          1.5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 518.015,
+      "end_time": 544.459,
+      "moving": 0,
+      "location": {
+        "xyz_name": "rightbroadcasting",
+        "position": [
+          6.0,
+          -10.0,
+          5
+        ],
+        "position_rel": [
+          6.0,
+          -10.0,
+          5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 564.122,
+      "end_time": 568.385,
+      "moving": 0,
+      "location": {
+        "xyz_name": "righttrain/whistle",
+        "position": [
+          6.0,
+          -10.0,
+          1.5
+        ],
+        "position_rel": [
+          6.0,
+          -10.0,
+          1.5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 562.543,
+      "end_time": 568.478,
+      "moving": 0,
+      "location": {
+        "xyz_name": "rightbroadcasting",
+        "position": [
+          6.0,
+          -10.0,
+          5
+        ],
+        "position_rel": [
+          6.0,
+          -10.0,
+          5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 578.043,
+      "end_time": 582.366,
+      "moving": 0,
+      "location": {
+        "xyz_name": "righttrain/whistle",
+        "position": [
+          6.0,
+          -10.0,
+          1.5
+        ],
+        "position_rel": [
+          6.0,
+          -10.0,
+          1.5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "train",
+      "start_time": 526.147,
+      "end_time": 560.4,
+      "moving": 0,
+      "location": {
+        "xyz_name": "righttrain/whistle",
+        "position": [
+          6.0,
+          -10.0,
+          1.5
+        ],
+        "position_rel": [
+          6.0,
+          -10.0,
+          1.5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 604.911,
+      "end_time": 622.146,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "0",
+        "left_right": "0",
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "train",
+      "start_time": 601.098,
+      "end_time": 619.0,
+      "moving": 0,
+      "location": {
+        "xyz_name": "righttrain/whistle",
+        "position": [
+          6.0,
+          -10.0,
+          1.5
+        ],
+        "position_rel": [
+          6.0,
+          -10.0,
+          1.5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "music",
+      "start_time": 588.372,
+      "end_time": 674.376,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "0",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 675.915,
+      "end_time": 690.664,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "0",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "music",
+      "start_time": 685.908,
+      "end_time": 711.762,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "0",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 709.762,
+      "end_time": 723.769,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "0",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "crash",
+      "start_time": 700.575,
+      "end_time": 702.35,
+      "moving": 0,
+      "location": {
+        "heading": 350.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "train",
+      "start_time": 539.0,
+      "end_time": 566.0,
+      "moving": 0,
+      "location": {
+        "xyz_name": "lefttrain/whistle",
+        "position": [
+          -4.0,
+          -10.0,
+          1.5
+        ],
+        "position_rel": [
+          -4.0,
+          -10.0,
+          1.5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 725.018,
+      "end_time": 741.709,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "0",
+        "left_right": "0",
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 746.164,
+      "end_time": 780.0,
+      "moving": 0,
+      "location": {
+        "xyz_name": "rightbroadcasting",
+        "position": [
+          6.0,
+          -10.0,
+          5
+        ],
+        "position_rel": [
+          6.0,
+          -10.0,
+          5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "train",
+      "start_time": 744.181,
+      "end_time": 788.0,
+      "moving": 0,
+      "location": {
+        "xyz_name": "righttrain/whistle",
+        "position": [
+          6.0,
+          -10.0,
+          1.5
+        ],
+        "position_rel": [
+          6.0,
+          -10.0,
+          1.5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 759.377,
+      "end_time": 796.111,
+      "moving": 0,
+      "location": {
+        "xyz_name": "leftbroadcasting",
+        "position": [
+          -4.0,
+          -10.0,
+          5
+        ],
+        "position_rel": [
+          -4.0,
+          -10.0,
+          5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 792.876,
+      "end_time": 796.103,
+      "moving": 0,
+      "location": {
+        "xyz_name": "righttrain/whistle",
+        "position": [
+          6.0,
+          -10.0,
+          1.5
+        ],
+        "position_rel": [
+          6.0,
+          -10.0,
+          1.5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 790.996,
+      "end_time": 797.834,
+      "moving": 0,
+      "location": {
+        "xyz_name": "rightbroadcasting",
+        "position": [
+          6.0,
+          -10.0,
+          5
+        ],
+        "position_rel": [
+          6.0,
+          -10.0,
+          5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "train",
+      "start_time": 760.782,
+      "end_time": 800.572,
+      "moving": 0,
+      "location": {
+        "xyz_name": "lefttrain/whistle",
+        "position": [
+          -4.0,
+          -10.0,
+          1.5
+        ],
+        "position_rel": [
+          -4.0,
+          -10.0,
+          1.5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 803.837,
+      "end_time": 806.586,
+      "moving": 0,
+      "location": {
+        "xyz_name": "lefttrain/whistle",
+        "position": [
+          -4.0,
+          -10.0,
+          1.5
+        ],
+        "position_rel": [
+          -4.0,
+          -10.0,
+          1.5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 805.082,
+      "end_time": 811.471,
+      "moving": 0,
+      "location": {
+        "xyz_name": "leftbroadcasting",
+        "position": [
+          -4.0,
+          -10.0,
+          5
+        ],
+        "position_rel": [
+          -4.0,
+          -10.0,
+          5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 806.103,
+      "end_time": 815.262,
+      "moving": 0,
+      "location": {
+        "xyz_name": "righttrain/whistle",
+        "position": [
+          6.0,
+          -10.0,
+          1.5
+        ],
+        "position_rel": [
+          6.0,
+          -10.0,
+          1.5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 839.0,
+      "end_time": 846.207,
+      "moving": 0,
+      "location": {
+        "xyz_name": "lefttrain/whistle",
+        "position": [
+          -4.0,
+          -10.0,
+          1.5
+        ],
+        "position_rel": [
+          -4.0,
+          -10.0,
+          1.5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "train",
+      "start_time": 828.867,
+      "end_time": 845.0,
+      "moving": 0,
+      "location": {
+        "xyz_name": "righttrain/whistle",
+        "position": [
+          6.0,
+          -10.0,
+          1.5
+        ],
+        "position_rel": [
+          6.0,
+          -10.0,
+          1.5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 844.988,
+      "end_time": 861.731,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "0",
+        "left_right": "0",
+        "up_down": "up"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "music",
+      "start_time": 889.608,
+      "end_time": 891.635,
+      "moving": 0,
+      "location": {
+        "heading": 12.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "train",
+      "start_time": 859.525,
+      "end_time": 900.9,
+      "moving": 0,
+      "location": {
+        "xyz_name": "lefttrain/whistle",
+        "position": [
+          -4.0,
+          -10.0,
+          1.5
+        ],
+        "position_rel": [
+          -4.0,
+          -10.0,
+          1.5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "music",
+      "start_time": 23.552,
+      "end_time": 28.851,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "0",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 118.318,
+      "end_time": 126.543,
+      "moving": 1,
+      "location": {
+        "heading": 8.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 12.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 869.649,
+      "end_time": 879.038,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "0",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 882.02,
+      "end_time": 892.741,
+      "moving": 1,
+      "location": {
+        "heading": 352.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 17.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 894.281,
+      "end_time": 900.9,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "0",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 627.269,
+      "end_time": 635.352,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "0",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 628.302,
+      "end_time": 647.094,
+      "moving": 0,
+      "location": {
+        "heading": 7.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 188.859,
+      "end_time": 196.77,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "left",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 199.683,
+      "end_time": 210.419,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "0",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 284.995,
+      "end_time": 304.881,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "back",
+        "left_right": "0",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "human_vocalization",
+      "start_time": 822.665,
+      "end_time": 826.849,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "0",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "train",
+      "start_time": 501.156,
+      "end_time": 512.549,
+      "moving": 0,
+      "location": {
+        "xyz_name": "lefttrain/whistle",
+        "position": [
+          -4.0,
+          -10.0,
+          1.5
+        ],
+        "position_rel": [
+          -4.0,
+          -10.0,
+          1.5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 506.637,
+      "end_time": 515.462,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "left",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "speech",
+      "start_time": 564.269,
+      "end_time": 570.304,
+      "moving": 0,
+      "location": {
+        "xyz_name": "rightbroadcasting",
+        "position": [
+          6.0,
+          -10.0,
+          5
+        ],
+        "position_rel": [
+          6.0,
+          -10.0,
+          5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "train",
+      "start_time": 571.164,
+      "end_time": 585.897,
+      "moving": 0,
+      "location": {
+        "xyz_name": "righttrain/whistle",
+        "position": [
+          6.0,
+          -10.0,
+          1.5
+        ],
+        "position_rel": [
+          6.0,
+          -10.0,
+          1.5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    },
+    {
+      "event_name": "train",
+      "start_time": 623.907,
+      "end_time": 644.137,
+      "moving": 0,
+      "location": {
+        "xyz_name": "righttrain/whistle",
+        "position": [
+          6.0,
+          -10.0,
+          1.5
+        ],
+        "position_rel": [
+          6.0,
+          -10.0,
+          1.5
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T20:07:32.699604"
+    }
+  ],
+  "aligned": true,
+  "aligned_audio": "aligned_foa.wav",
+  "aligned_video": "aligned_preview.mp4",
+  "aligned_duration": 900.9,
+  "pruned_to_duration": true,
+  "coord_system": "front_x_left_y_up_z",
+  "listener_body_frame": true
+}

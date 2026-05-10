@@ -1,0 +1,1742 @@
+{
+  "scene": "dorm",
+  "detailed": 0,
+  "audio_path": "preview.mp4",
+  "audio_time": "20260316-164914",
+  "video_time": "20260316-164913",
+  "offset_frame": -13,
+  "offset_time": 0.433,
+  "fps": 30,
+  "annotations": [
+    {
+      "event_name": "door",
+      "start_time": 11.316,
+      "end_time": 13.429,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "chair",
+      "start_time": 14.738,
+      "end_time": 17.55,
+      "moving": 0,
+      "location": {
+        "heading": 131.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 15.611,
+      "end_time": 23.897,
+      "moving": 1,
+      "location": {
+        "heading": 143.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 169.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 31.702,
+      "end_time": 39.58,
+      "moving": 1,
+      "location": {
+        "heading": 168.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 131.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 47.194,
+      "end_time": 49.25,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 69.876,
+      "end_time": 71.876,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 53.09,
+      "end_time": 55.0,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 75.289,
+      "end_time": 78.289,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 110.12,
+      "end_time": 112.936,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 113.475,
+      "end_time": 115.475,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 24.07,
+      "end_time": 27.048,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 30.658,
+      "end_time": 38.194,
+      "moving": 1,
+      "location": {
+        "heading": 173.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "left",
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 31.076,
+      "end_time": 34.356,
+      "moving": 0,
+      "location": {
+        "heading": 132.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 48.587,
+      "end_time": 48.72,
+      "moving": 0,
+      "location": {
+        "heading": 122.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 54.573,
+      "end_time": 66.569,
+      "moving": 1,
+      "location": {
+        "heading": 171.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 48.687,
+      "end_time": 61.757,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "left",
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 67.582,
+      "end_time": 69.516,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "left",
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 70.516,
+      "end_time": 71.763,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 72.045,
+      "end_time": 74.643,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 76.368,
+      "end_time": 78.821,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 80.95,
+      "end_time": 85.908,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "left",
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 86.683,
+      "end_time": 90.327,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "left",
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "plastic",
+      "start_time": 94.734,
+      "end_time": 96.162,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "left",
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 96.162,
+      "end_time": 120.0,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "left",
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 124.894,
+      "end_time": 127.509,
+      "moving": 1,
+      "location": {
+        "heading": 156.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 170.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "plastic",
+      "start_time": 119.0,
+      "end_time": 130.89,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "left",
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "plastic",
+      "start_time": 133.234,
+      "end_time": 134.16,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "left",
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 128.337,
+      "end_time": 137.947,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "left",
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 141.625,
+      "end_time": 144.655,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 144.308,
+      "end_time": 147.051,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "glass",
+      "start_time": 132.16,
+      "end_time": 146.991,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "left",
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "plastic",
+      "start_time": 148.969,
+      "end_time": 154.331,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "left",
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 144.418,
+      "end_time": 154.842,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "left",
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 155.233,
+      "end_time": 160.265,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "left",
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 161.036,
+      "end_time": 164.457,
+      "moving": 1,
+      "location": {
+        "heading": 167.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 156.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 176.742,
+      "end_time": 179.282,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 170.531,
+      "end_time": 173.902,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "left",
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 175.547,
+      "end_time": 177.547,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 184.173,
+      "end_time": 187.689,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 186.41,
+      "end_time": 193.602,
+      "moving": 1,
+      "location": {
+        "heading": 141.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 170.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 211.787,
+      "end_time": 214.867,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 237.015,
+      "end_time": 240.418,
+      "moving": 1,
+      "location": {
+        "heading": 170.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 135.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 183.064,
+      "end_time": 242.522,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "left",
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "plastic",
+      "start_time": 217.889,
+      "end_time": 243.048,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "left",
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 248.007,
+      "end_time": 250.007,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 247.466,
+      "end_time": 257.924,
+      "moving": 1,
+      "location": {
+        "heading": 135.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 167.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "human_vocalization",
+      "start_time": 256.542,
+      "end_time": 258.542,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "left",
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 262.619,
+      "end_time": 265.438,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "cat",
+      "start_time": 263.438,
+      "end_time": 266.127,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "left",
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "cat",
+      "start_time": 266.051,
+      "end_time": 268.987,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "left",
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 267.95,
+      "end_time": 271.106,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 261.702,
+      "end_time": 265.0,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "left",
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 261.024,
+      "end_time": 263.024,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "cat",
+      "start_time": 274.937,
+      "end_time": 282.937,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "left",
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 283.62,
+      "end_time": 286.181,
+      "moving": 0,
+      "location": {
+        "heading": 136.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 271.054,
+      "end_time": 282.152,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "left",
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 279.213,
+      "end_time": 282.71,
+      "moving": 1,
+      "location": {
+        "heading": 155.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 138.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 287.779,
+      "end_time": 289.905,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 288.796,
+      "end_time": 290.796,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 288.796,
+      "end_time": 290.796,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 289.475,
+      "end_time": 292.301,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "left",
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 290.301,
+      "end_time": 292.301,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 294.217,
+      "end_time": 296.217,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 296.805,
+      "end_time": 302.888,
+      "moving": 1,
+      "location": {
+        "heading": 141.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 159.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 302.339,
+      "end_time": 304.803,
+      "moving": 1,
+      "location": {
+        "heading": 157.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 169.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 309.042,
+      "end_time": 315.623,
+      "moving": 1,
+      "location": {
+        "heading": 168.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 143.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 295.971,
+      "end_time": 320.15,
+      "moving": 0,
+      "location": {
+        "heading": 124.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 323.235,
+      "end_time": 325.235,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 324.345,
+      "end_time": 329.718,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 323.039,
+      "end_time": 327.826,
+      "moving": 1,
+      "location": {
+        "heading": 19.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 76.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 327.826,
+      "end_time": 338.536,
+      "moving": 1,
+      "location": {
+        "heading": 76.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 100.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 351.842,
+      "end_time": 361.064,
+      "moving": 1,
+      "location": {
+        "heading": 102.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 71.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 361.064,
+      "end_time": 365.57,
+      "moving": 1,
+      "location": {
+        "heading": 71.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 10.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 377.022,
+      "end_time": 379.582,
+      "moving": 1,
+      "location": {
+        "heading": 17.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 67.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 379.582,
+      "end_time": 386.222,
+      "moving": 1,
+      "location": {
+        "heading": 67.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 98.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 388.813,
+      "end_time": 390.813,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 390.985,
+      "end_time": 394.093,
+      "moving": 1,
+      "location": {
+        "heading": 11.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 73.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 394.545,
+      "end_time": 396.545,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 394.093,
+      "end_time": 399.78,
+      "moving": 1,
+      "location": {
+        "heading": 73.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 97.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 399.999,
+      "end_time": 401.999,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 402.603,
+      "end_time": 405.393,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 406.837,
+      "end_time": 408.837,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 409.39,
+      "end_time": 412.739,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 408.246,
+      "end_time": 410.246,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 408.716,
+      "end_time": 417.459,
+      "moving": 1,
+      "location": {
+        "heading": 143.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 168.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 417.11,
+      "end_time": 421.564,
+      "moving": 1,
+      "location": {
+        "heading": 13.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 74.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 421.564,
+      "end_time": 429.519,
+      "moving": 1,
+      "location": {
+        "heading": 74.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 99.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 429.28,
+      "end_time": 431.28,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 434.217,
+      "end_time": 436.217,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 439.853,
+      "end_time": 442.853,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 471.689,
+      "end_time": 473.689,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 476.948,
+      "end_time": 478.948,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 477.19,
+      "end_time": 484.219,
+      "moving": 1,
+      "location": {
+        "heading": 97.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 110.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 492.848,
+      "end_time": 498.23,
+      "moving": 1,
+      "location": {
+        "heading": 160.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 141.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 497.59,
+      "end_time": 499.59,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 501.707,
+      "end_time": 504.1,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 504.715,
+      "end_time": 509.579,
+      "moving": 1,
+      "location": {
+        "heading": 16.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 73.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 509.579,
+      "end_time": 517.503,
+      "moving": 1,
+      "location": {
+        "heading": 73.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 97.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 525.981,
+      "end_time": 527.981,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 523.391,
+      "end_time": 529.121,
+      "moving": 1,
+      "location": {
+        "heading": 142.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 169.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 516.803,
+      "end_time": 526.05,
+      "moving": 1,
+      "location": {
+        "heading": 96.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 8.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 534.854,
+      "end_time": 538.443,
+      "moving": 1,
+      "location": {
+        "heading": 166.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 140.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 544.973,
+      "end_time": 548.173,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 550.896,
+      "end_time": 552.896,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 558.346,
+      "end_time": 560.346,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 559.063,
+      "end_time": 565.09,
+      "moving": 1,
+      "location": {
+        "heading": 164.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 143.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "door",
+      "start_time": 563.937,
+      "end_time": 565.937,
+      "moving": 0,
+      "location": {
+        "heading": 111.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 565.716,
+      "end_time": 574.154,
+      "moving": 1,
+      "location": {
+        "heading": 97.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "location_end": {
+        "heading": 110.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "down"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    },
+    {
+      "event_name": "appliance",
+      "start_time": 444.423,
+      "end_time": 574.154,
+      "moving": 0,
+      "location": {
+        "heading": 127.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-16T19:18:38.732565"
+    }
+  ],
+  "aligned": true,
+  "aligned_audio": "aligned_foa.wav",
+  "aligned_video": "aligned_preview.mp4",
+  "aligned_duration": 576.478667,
+  "pruned_to_duration": true,
+  "coord_system": "front_x_left_y_up_z"
+}

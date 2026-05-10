@@ -1,0 +1,1760 @@
+{
+  "scene": "bizhiju_building8",
+  "detailed": 1,
+  "audio_path": "preview.mp4",
+  "audio_time": "20260319-114533",
+  "video_time": "20260319-114533",
+  "offset_frame": 2,
+  "offset_time": 0.067,
+  "fps": 30,
+  "xyz_location": [
+    {
+      "event_id": 1,
+      "name": "cooking",
+      "position": [
+        1.916326,
+        2.197201,
+        0
+      ],
+      "position_rel": [
+        3.416723,
+        0.588223,
+        -0.23
+      ]
+    },
+    {
+      "event_id": 2,
+      "name": "cutting",
+      "position": [
+        1.15334,
+        1.622438,
+        0
+      ],
+      "position_rel": [
+        2.653737,
+        0.01346,
+        -0.23
+      ]
+    },
+    {
+      "event_id": 3,
+      "name": "watering",
+      "position": [
+        0.670557,
+        0.967137,
+        0
+      ],
+      "position_rel": [
+        2.170954,
+        -0.641842,
+        -0.23
+      ]
+    },
+    {
+      "event_id": 4,
+      "name": "dustbin",
+      "position": [
+        -0.389457,
+        1.004153,
+        0.5
+      ],
+      "position_rel": [
+        1.11094,
+        -0.604825,
+        0.27
+      ]
+    },
+    {
+      "event_id": 5,
+      "name": "desk",
+      "position": [
+        1.000115,
+        2.29995,
+        0.35
+      ],
+      "position_rel": [
+        2.500512,
+        0.690972,
+        0.12
+      ]
+    },
+    {
+      "event_id": 6,
+      "name": "rangehood",
+      "position": [
+        1.849921,
+        1.916505,
+        0.82
+      ],
+      "position_rel": [
+        3.350317,
+        0.307527,
+        0.59
+      ]
+    },
+    {
+      "name": "cooking_speech",
+      "position": [
+        1.916326,
+        2.197201,
+        0.7
+      ],
+      "position_rel": [
+        3.416723,
+        0.588223,
+        0.47
+      ]
+    },
+    {
+      "name": "cutting_speech",
+      "position": [
+        1.15334,
+        1.622438,
+        0.7
+      ],
+      "position_rel": [
+        2.653737,
+        0.01346,
+        0.47
+      ]
+    },
+    {
+      "name": "watering_speech",
+      "position": [
+        0.670557,
+        0.967137,
+        0.7
+      ],
+      "position_rel": [
+        2.170954,
+        -0.641842,
+        0.47
+      ]
+    },
+    {
+      "name": "dustbin_speech",
+      "position": [
+        -0.389457,
+        1.004153,
+        0.7
+      ],
+      "position_rel": [
+        1.11094,
+        -0.604825,
+        0.47
+      ]
+    },
+    {
+      "name": "desk_speech",
+      "position": [
+        1.000115,
+        2.29995,
+        0.7
+      ],
+      "position_rel": [
+        2.500512,
+        0.690972,
+        0.47
+      ]
+    }
+  ],
+  "listener": {
+    "position": [
+      -1.500396,
+      1.608978,
+      0.23
+    ],
+    "orientation": [
+      133,
+      0,
+      0
+    ],
+    "position_rel": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "orientation_rel": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "annotations": [
+    {
+      "event_name": "kitchenware",
+      "start_time": 0.954333,
+      "end_time": 4.973333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cutting",
+        "position": [
+          1.15334,
+          1.622438,
+          0
+        ],
+        "position_rel": [
+          2.653737,
+          0.01346,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "water_tap_and_faucet",
+      "start_time": 0.933333,
+      "end_time": 4.318333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "watering",
+        "position": [
+          0.670557,
+          0.967137,
+          0
+        ],
+        "position_rel": [
+          2.170954,
+          -0.641842,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "kitchenware",
+      "start_time": 6.973333,
+      "end_time": 14.214333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cutting",
+        "position": [
+          1.15334,
+          1.622438,
+          0
+        ],
+        "position_rel": [
+          2.653737,
+          0.01346,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "metal_clink",
+      "start_time": 13.214333,
+      "end_time": 14.956333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cutting",
+        "position": [
+          1.15334,
+          1.622438,
+          0
+        ],
+        "position_rel": [
+          2.653737,
+          0.01346,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "water_tap_and_faucet",
+      "start_time": 15.637333,
+      "end_time": 19.165333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "watering",
+        "position": [
+          0.670557,
+          0.967137,
+          0
+        ],
+        "position_rel": [
+          2.170954,
+          -0.641842,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 19.368333,
+      "end_time": 25.757333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 21.562333,
+      "end_time": 27.175333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "water_tap_and_faucet",
+      "start_time": 30.879333,
+      "end_time": 33.659333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "watering",
+        "position": [
+          0.670557,
+          0.967137,
+          0
+        ],
+        "position_rel": [
+          2.170954,
+          -0.641842,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "metal_clink",
+      "start_time": 39.288333,
+      "end_time": 41.142333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 128.916333,
+      "end_time": 133.777333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking_speech",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "water_tap_and_faucet",
+      "start_time": 31.713333,
+      "end_time": 34.542333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "watering",
+        "position": [
+          0.670557,
+          0.967137,
+          0
+        ],
+        "position_rel": [
+          2.170954,
+          -0.641842,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "kitchenware",
+      "start_time": 39.595333,
+      "end_time": 42.417333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cutting",
+        "position": [
+          1.15334,
+          1.622438,
+          0
+        ],
+        "position_rel": [
+          2.653737,
+          0.01346,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "cooking",
+      "start_time": 60.789333,
+      "end_time": 87.155333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "kitchenware",
+      "start_time": 86.155333,
+      "end_time": 89.744333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cutting",
+        "position": [
+          1.15334,
+          1.622438,
+          0
+        ],
+        "position_rel": [
+          2.653737,
+          0.01346,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 126.295333,
+      "end_time": 136.038333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "watering_speech",
+        "position": [
+          0.670557,
+          0.967137,
+          0
+        ],
+        "position_rel": [
+          2.170954,
+          -0.641842,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "dustbin",
+      "start_time": 139.151333,
+      "end_time": 144.990333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "dustbin",
+        "position": [
+          -0.389457,
+          1.004153,
+          0.5
+        ],
+        "position_rel": [
+          1.11094,
+          -0.604825,
+          0.27
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 270.680333,
+      "end_time": 275.387333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking_speech",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 296.204333,
+      "end_time": 301.290333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "kitchenware",
+      "start_time": 303.009333,
+      "end_time": 306.116333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "cooking",
+      "start_time": 87.155333,
+      "end_time": 310.425333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "dustbin",
+      "start_time": 321.105333,
+      "end_time": 326.104333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "dustbin",
+        "position": [
+          -0.389457,
+          1.004153,
+          0.5
+        ],
+        "position_rel": [
+          1.11094,
+          -0.604825,
+          0.27
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "kitchenware",
+      "start_time": 330.343333,
+      "end_time": 344.244333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "water_tap_and_faucet",
+      "start_time": 347.005333,
+      "end_time": 358.133333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "watering",
+        "position": [
+          0.670557,
+          0.967137,
+          0
+        ],
+        "position_rel": [
+          2.170954,
+          -0.641842,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 359.976333,
+      "end_time": 365.698333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 378.311333,
+      "end_time": 383.808333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "cooking",
+      "start_time": 381.808333,
+      "end_time": 388.646333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 386.646333,
+      "end_time": 391.086333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "plastic",
+      "start_time": 390.389333,
+      "end_time": 396.967333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "desk",
+        "position": [
+          1.000115,
+          2.29995,
+          0.35
+        ],
+        "position_rel": [
+          2.500512,
+          0.690972,
+          0.12
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "plastic",
+      "start_time": 408.120333,
+      "end_time": 412.820333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "plastic",
+      "start_time": 412.850333,
+      "end_time": 416.136333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "desk",
+        "position": [
+          1.000115,
+          2.29995,
+          0.35
+        ],
+        "position_rel": [
+          2.500512,
+          0.690972,
+          0.12
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "kitchenware",
+      "start_time": 419.933333,
+      "end_time": 422.378333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cutting",
+        "position": [
+          1.15334,
+          1.622438,
+          0
+        ],
+        "position_rel": [
+          2.653737,
+          0.01346,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "cabinet",
+      "start_time": 425.758333,
+      "end_time": 434.322333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "metal_clink",
+      "start_time": 430.030333,
+      "end_time": 436.376333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 439.348333,
+      "end_time": 441.894333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 442.882333,
+      "end_time": 449.431333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking_speech",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "water_tap_and_faucet",
+      "start_time": 454.521333,
+      "end_time": 475.108333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "watering",
+        "position": [
+          0.670557,
+          0.967137,
+          0
+        ],
+        "position_rel": [
+          2.170954,
+          -0.641842,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 483.079333,
+      "end_time": 489.226333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking_speech",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 488.869333,
+      "end_time": 494.065333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking_speech",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "metal_clink",
+      "start_time": 494.042333,
+      "end_time": 498.874333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 501.900333,
+      "end_time": 508.090333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking_speech",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 509.834333,
+      "end_time": 514.678333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking_speech",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "metal_clink",
+      "start_time": 514.591333,
+      "end_time": 522.277333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 525.983333,
+      "end_time": 530.880333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking_speech",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 444.274333,
+      "end_time": 537.165333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 539.409333,
+      "end_time": 541.376333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 590.154333,
+      "end_time": 600.120333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking_speech",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 599.933333,
+      "end_time": 604.889333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cutting_speech",
+        "position": [
+          1.15334,
+          1.622438,
+          0
+        ],
+        "position_rel": [
+          2.653737,
+          0.01346,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "plastic",
+      "start_time": 622.788333,
+      "end_time": 627.032333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "cooking",
+      "start_time": 601.748333,
+      "end_time": 634.126333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "plastic",
+      "start_time": 646.484333,
+      "end_time": 655.419333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "kitchenware",
+      "start_time": 653.700333,
+      "end_time": 659.972333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "kitchenware",
+      "start_time": 664.496333,
+      "end_time": 667.850333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 688.256333,
+      "end_time": 696.154333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 697.916333,
+      "end_time": 701.648333,
+      "moving": 0,
+      "location": {
+        "headmining": null,
+        "front_back": "back",
+        "left_right": "left",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "kitchenware",
+      "start_time": 681.197333,
+      "end_time": 704.668333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "metal_clink",
+      "start_time": 753.289333,
+      "end_time": 755.700333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "cooking",
+      "start_time": 703.668333,
+      "end_time": 794.730333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "plastic",
+      "start_time": 851.374333,
+      "end_time": 854.817333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 853.817333,
+      "end_time": 859.914333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 898.182333,
+      "end_time": 899.083333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "cooking",
+      "start_time": 801.405333,
+      "end_time": 901.864,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "metal_clink",
+      "start_time": 14.211333,
+      "end_time": 16.308333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "water_tap_and_faucet",
+      "start_time": 31.762333,
+      "end_time": 35.650333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "watering",
+        "position": [
+          0.670557,
+          0.967137,
+          0
+        ],
+        "position_rel": [
+          2.170954,
+          -0.641842,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "plastic",
+      "start_time": 34.973333,
+      "end_time": 40.336333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cutting",
+        "position": [
+          1.15334,
+          1.622438,
+          0
+        ],
+        "position_rel": [
+          2.653737,
+          0.01346,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "kitchenware",
+      "start_time": 48.141333,
+      "end_time": 55.567333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "metal_clink",
+      "start_time": 309.533333,
+      "end_time": 320.107333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "plastic",
+      "start_time": 399.081333,
+      "end_time": 418.308333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "plastic",
+      "start_time": 550.008333,
+      "end_time": 559.253333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "desk",
+        "position": [
+          1.000115,
+          2.29995,
+          0.35
+        ],
+        "position_rel": [
+          2.500512,
+          0.690972,
+          0.12
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "metal_clink",
+      "start_time": 568.139333,
+      "end_time": 574.640333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "plastic",
+      "start_time": 635.399333,
+      "end_time": 650.407333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "metal_clink",
+      "start_time": 670.582333,
+      "end_time": 674.653333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "metal_clink",
+      "start_time": 678.122333,
+      "end_time": 685.080333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "glass",
+      "start_time": 793.006333,
+      "end_time": 802.432333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "cooking",
+      "start_time": 365.812333,
+      "end_time": 378.700333,
+      "moving": 0,
+      "location": {
+        "xyz_name": "cooking",
+        "position": [
+          1.916326,
+          2.197201,
+          0
+        ],
+        "position_rel": [
+          3.416723,
+          0.588223,
+          -0.23
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    },
+    {
+      "event_name": "rangehood",
+      "start_time": 0.933333,
+      "end_time": 901.864,
+      "moving": 0,
+      "location": {
+        "xyz_name": "rangehood",
+        "position": [
+          1.849921,
+          1.916505,
+          0.82
+        ],
+        "position_rel": [
+          3.350317,
+          0.307527,
+          0.59
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-18T01:54:18.422416"
+    }
+  ],
+  "aligned": true,
+  "aligned_audio": "aligned_foa.wav",
+  "aligned_video": "aligned_preview.mp4",
+  "aligned_duration": 901.864,
+  "pruned_to_duration": true,
+  "coord_system": "front_x_left_y_up_z",
+  "listener_body_frame": true
+}

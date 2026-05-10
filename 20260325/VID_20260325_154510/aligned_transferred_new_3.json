@@ -1,0 +1,4220 @@
+{
+  "scene": "zhamen",
+  "detailed": 0,
+  "audio_path": "preview.mp4",
+  "audio_time": "20260325-154510",
+  "video_time": "20260325-154510",
+  "offset_frame": -32,
+  "offset_time": 0.1,
+  "fps": 30,
+  "xyz_location": [
+    {
+      "event_id": 1,
+      "name": "front",
+      "position": [
+        0.5,
+        -1.5,
+        0.2
+      ],
+      "position_rel": [
+        0.5,
+        -1.5,
+        0.2
+      ]
+    },
+    {
+      "event_id": 2,
+      "name": "back",
+      "position": [
+        -0.5,
+        1.5,
+        0.2
+      ],
+      "position_rel": [
+        -0.5,
+        1.5,
+        0.2
+      ]
+    }
+  ],
+  "listener": {
+    "position": [
+      0.0,
+      0.0,
+      0
+    ],
+    "orientation": [
+      0,
+      0,
+      0
+    ],
+    "position_rel": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "orientation_rel": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "annotations": [
+    {
+      "event_name": "vehicle",
+      "start_time": 0.0,
+      "end_time": 5.572,
+      "moving": 1,
+      "location": {
+        "heading": 34.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 341.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 9.402,
+      "end_time": 11.588,
+      "moving": 1,
+      "location": {
+        "heading": 179.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 204.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 11.748,
+      "end_time": 13.554,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 14.014,
+      "end_time": 16.401,
+      "moving": 0,
+      "location": {
+        "heading": 281.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 19.734,
+      "end_time": 20.91,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 19.61,
+      "end_time": 20.61,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 24.128,
+      "end_time": 26.305,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 27.428,
+      "end_time": 28.783,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 29.027,
+      "end_time": 29.871,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 32.198,
+      "end_time": 33.618,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 44.326,
+      "end_time": 45.326,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 46.571,
+      "end_time": 47.571,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 57.668,
+      "end_time": 60.073,
+      "moving": 1,
+      "location": {
+        "heading": 47.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 41.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 60.268,
+      "end_time": 61.268,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 69.489,
+      "end_time": 71.748,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 72.967,
+      "end_time": 73.967,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 74.788,
+      "end_time": 75.788,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 79.819,
+      "end_time": 81.519,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 81.519,
+      "end_time": 84.259,
+      "moving": 1,
+      "location": {
+        "heading": 253.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 340.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 84.38,
+      "end_time": 85.38,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 86.678,
+      "end_time": 88.42,
+      "moving": 1,
+      "location": {
+        "heading": 91.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 168.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 91.75,
+      "end_time": 93.129,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 95.871,
+      "end_time": 102.88,
+      "moving": 0,
+      "location": {
+        "heading": 166.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 111.625,
+      "end_time": 113.102,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 105.02,
+      "end_time": 113.779,
+      "moving": 1,
+      "location": {
+        "heading": 357.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 51.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 114.282,
+      "end_time": 120.995,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 125.288,
+      "end_time": 127.036,
+      "moving": 0,
+      "location": {
+        "heading": 168.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 133.669,
+      "end_time": 134.669,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 143.901,
+      "end_time": 147.819,
+      "moving": 0,
+      "location": {
+        "heading": 24.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 128.026,
+      "end_time": 147.819,
+      "moving": 1,
+      "location": {
+        "heading": 348.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 213.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 136.323,
+      "end_time": 147.819,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 153.098,
+      "end_time": 154.941,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 151.082,
+      "end_time": 155.634,
+      "moving": 0,
+      "location": {
+        "heading": 225.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 150.082,
+      "end_time": 155.634,
+      "moving": 0,
+      "location": {
+        "heading": 230.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 166.823,
+      "end_time": 168.979,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 168.979,
+      "end_time": 170.483,
+      "moving": 1,
+      "location": {
+        "heading": 293.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 37.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 174.005,
+      "end_time": 177.807,
+      "moving": 0,
+      "location": {
+        "heading": 171.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 173.605,
+      "end_time": 177.807,
+      "moving": 0,
+      "location": {
+        "heading": 169.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 177.225,
+      "end_time": 179.475,
+      "moving": 0,
+      "location": {
+        "heading": 250.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 180.944,
+      "end_time": 181.654,
+      "moving": 1,
+      "location": {
+        "heading": 316.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 321.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 191.014,
+      "end_time": 192.441,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 191.441,
+      "end_time": 192.607,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 187.283,
+      "end_time": 201.945,
+      "moving": 0,
+      "location": {
+        "heading": 177.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 187.283,
+      "end_time": 201.115,
+      "moving": 0,
+      "location": {
+        "heading": 177.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 184.31,
+      "end_time": 201.115,
+      "moving": 0,
+      "location": {
+        "heading": 177.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 208.945,
+      "end_time": 214.24,
+      "moving": 1,
+      "location": {
+        "heading": 293.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 347.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 215.864,
+      "end_time": 216.864,
+      "moving": 0,
+      "location": {
+        "heading": 250.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 232.553,
+      "end_time": 236.554,
+      "moving": 1,
+      "location": {
+        "heading": 343.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 45.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 242.412,
+      "end_time": 243.412,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 251.452,
+      "end_time": 252.452,
+      "moving": 0,
+      "location": {
+        "heading": 250.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 254.358,
+      "end_time": 255.358,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 225.298,
+      "end_time": 260.423,
+      "moving": 0,
+      "location": {
+        "heading": 199.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 272.377,
+      "end_time": 274.354,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 274.354,
+      "end_time": 275.798,
+      "moving": 1,
+      "location": {
+        "heading": 42.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 169.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 283.708,
+      "end_time": 284.708,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 285.343,
+      "end_time": 287.439,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 286.343,
+      "end_time": 289.486,
+      "moving": 1,
+      "location": {
+        "heading": 65.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 168.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 290.821,
+      "end_time": 291.821,
+      "moving": 0,
+      "location": {
+        "heading": 168.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 291.758,
+      "end_time": 295.247,
+      "moving": 1,
+      "location": {
+        "heading": 169.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 171.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 297.441,
+      "end_time": 299.441,
+      "moving": 0,
+      "location": {
+        "heading": 229.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 299.81,
+      "end_time": 302.1,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 304.667,
+      "end_time": 305.027,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 306.027,
+      "end_time": 308.027,
+      "moving": 0,
+      "location": {
+        "heading": 256.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 318.614,
+      "end_time": 322.86,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 313.624,
+      "end_time": 323.434,
+      "moving": 0,
+      "location": {
+        "heading": 202.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 327.847,
+      "end_time": 338.0,
+      "moving": 1,
+      "location": {
+        "heading": 259.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 304.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 339.349,
+      "end_time": 340.349,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 348.021,
+      "end_time": 349.021,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 365.605,
+      "end_time": 398.403,
+      "moving": 0,
+      "location": {
+        "heading": 160.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 399.142,
+      "end_time": 403.121,
+      "moving": 0,
+      "location": {
+        "heading": 250.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 405.987,
+      "end_time": 406.987,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 408.106,
+      "end_time": 409.106,
+      "moving": 0,
+      "location": {
+        "heading": 250.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 419.608,
+      "end_time": 420.608,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 427.211,
+      "end_time": 429.047,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 430.393,
+      "end_time": 432.673,
+      "moving": 1,
+      "location": {
+        "heading": 266.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 344.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 434.024,
+      "end_time": 436.39,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 440.192,
+      "end_time": 442.827,
+      "moving": 1,
+      "location": {
+        "heading": 304.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 353.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 447.301,
+      "end_time": 450.732,
+      "moving": 1,
+      "location": {
+        "heading": 160.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 206.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 456.249,
+      "end_time": 458.46,
+      "moving": 0,
+      "location": {
+        "heading": 206.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 459.305,
+      "end_time": 460.221,
+      "moving": 1,
+      "location": {
+        "heading": 263.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 337.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 465.41,
+      "end_time": 466.41,
+      "moving": 0,
+      "location": {
+        "heading": 350.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 474.214,
+      "end_time": 475.214,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 480.32,
+      "end_time": 481.32,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 483.258,
+      "end_time": 485.793,
+      "moving": 1,
+      "location": {
+        "heading": 70.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 174.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 495.634,
+      "end_time": 496.634,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 497.693,
+      "end_time": 498.693,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 498.944,
+      "end_time": 502.186,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 505.693,
+      "end_time": 507.193,
+      "moving": 0,
+      "location": {
+        "heading": 250.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 516.733,
+      "end_time": 518.557,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 515.157,
+      "end_time": 521.616,
+      "moving": 1,
+      "location": {
+        "heading": 233.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 296.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "female_speech",
+      "start_time": 524.717,
+      "end_time": 528.232,
+      "moving": 1,
+      "location": {
+        "heading": 258.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 307.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 535.018,
+      "end_time": 537.018,
+      "moving": 0,
+      "location": {
+        "heading": 193.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 544.03,
+      "end_time": 545.03,
+      "moving": 0,
+      "location": {
+        "heading": 250.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 546.46,
+      "end_time": 548.7,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 551.857,
+      "end_time": 552.557,
+      "moving": 0,
+      "location": {
+        "heading": 193.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 552.901,
+      "end_time": 554.489,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 554.489,
+      "end_time": 557.836,
+      "moving": 1,
+      "location": {
+        "heading": 200.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 350.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 557.802,
+      "end_time": 559.954,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 558.954,
+      "end_time": 559.854,
+      "moving": 0,
+      "location": {
+        "heading": 76.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 560.664,
+      "end_time": 562.068,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 562.592,
+      "end_time": 563.592,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 584.139,
+      "end_time": 586.234,
+      "moving": 1,
+      "location": {
+        "heading": 37.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 38.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 586.007,
+      "end_time": 587.007,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 641.168,
+      "end_time": 642.168,
+      "moving": 0,
+      "location": {
+        "heading": 250.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 647.278,
+      "end_time": 648.278,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 648.554,
+      "end_time": 649.554,
+      "moving": 0,
+      "location": {
+        "heading": 250.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 677.497,
+      "end_time": 678.497,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 679.547,
+      "end_time": 680.547,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 682.15,
+      "end_time": 683.15,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 695.788,
+      "end_time": 696.788,
+      "moving": 0,
+      "location": {
+        "heading": 250.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 701.703,
+      "end_time": 703.707,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 702.707,
+      "end_time": 703.919,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 715.352,
+      "end_time": 716.352,
+      "moving": 0,
+      "location": {
+        "heading": 250.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 716.363,
+      "end_time": 719.303,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 728.98,
+      "end_time": 730.88,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 748.675,
+      "end_time": 750.631,
+      "moving": 1,
+      "location": {
+        "heading": 51.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 29.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 749.631,
+      "end_time": 751.037,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 756.067,
+      "end_time": 758.243,
+      "moving": 1,
+      "location": {
+        "heading": 27.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 43.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 759.36,
+      "end_time": 761.332,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 760.616,
+      "end_time": 761.928,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 763.796,
+      "end_time": 765.069,
+      "moving": 0,
+      "location": {
+        "heading": 63.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 769.288,
+      "end_time": 773.232,
+      "moving": 1,
+      "location": {
+        "heading": 138.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 20.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 775.353,
+      "end_time": 776.353,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 799.023,
+      "end_time": 800.023,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 815.879,
+      "end_time": 817.379,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 817.649,
+      "end_time": 821.972,
+      "moving": 0,
+      "location": {
+        "heading": 263.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 822.738,
+      "end_time": 823.738,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 843.028,
+      "end_time": 844.683,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 861.037,
+      "end_time": 864.043,
+      "moving": 1,
+      "location": {
+        "heading": 160.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 238.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 863.043,
+      "end_time": 864.72,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 865.477,
+      "end_time": 867.477,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 872.442,
+      "end_time": 874.042,
+      "moving": 0,
+      "location": {
+        "heading": 250.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 876.517,
+      "end_time": 879.466,
+      "moving": 0,
+      "location": {
+        "heading": 228.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 893.082,
+      "end_time": 898.206,
+      "moving": 0,
+      "location": {
+        "heading": 228.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "human_vocalization",
+      "start_time": 875.171,
+      "end_time": 896.171,
+      "moving": 0,
+      "location": {
+        "heading": 240.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 645.811,
+      "end_time": 646.576,
+      "moving": 1,
+      "location": {
+        "heading": 22.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 35.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 648.775,
+      "end_time": 651.439,
+      "moving": 1,
+      "location": {
+        "heading": 43.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 172.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 703.877,
+      "end_time": 707.437,
+      "moving": 1,
+      "location": {
+        "heading": 247.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 345.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 727.914,
+      "end_time": 728.914,
+      "moving": 0,
+      "location": {
+        "heading": 229.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 731.873,
+      "end_time": 733.579,
+      "moving": 1,
+      "location": {
+        "heading": 295.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 344.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 749.108,
+      "end_time": 751.171,
+      "moving": 1,
+      "location": {
+        "heading": 26.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 42.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 757.084,
+      "end_time": 758.084,
+      "moving": 0,
+      "location": {
+        "heading": 212.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 762.676,
+      "end_time": 764.654,
+      "moving": 1,
+      "location": {
+        "heading": 301.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 344.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 761.847,
+      "end_time": 764.489,
+      "moving": 1,
+      "location": {
+        "heading": 42.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 171.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 61.149,
+      "end_time": 63.649,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 114.831,
+      "end_time": 116.831,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 142.085,
+      "end_time": 145.485,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 296.999,
+      "end_time": 303.161,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 295.487,
+      "end_time": 302.78,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 330.834,
+      "end_time": 333.402,
+      "moving": 0,
+      "location": {
+        "heading": 258.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 409.451,
+      "end_time": 412.726,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 513.125,
+      "end_time": 514.625,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 517.27,
+      "end_time": 528.272,
+      "moving": 0,
+      "location": {
+        "heading": 256.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 839.274,
+      "end_time": 842.322,
+      "moving": 0,
+      "location": {
+        "heading": 256.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 723.643,
+      "end_time": 726.043,
+      "moving": 0,
+      "location": {
+        "heading": 256.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "bird",
+      "start_time": 595.848,
+      "end_time": 647.624,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "0",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "bird",
+      "start_time": 659.512,
+      "end_time": 683.525,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "0",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "bird",
+      "start_time": 697.294,
+      "end_time": 736.117,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "0",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "bird",
+      "start_time": 746.765,
+      "end_time": 769.29,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "0",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "bird",
+      "start_time": 769.29,
+      "end_time": 805.217,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "0",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "bird",
+      "start_time": 348.297,
+      "end_time": 372.945,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "0",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "bird",
+      "start_time": 9.762,
+      "end_time": 53.93,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "0",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 578.728,
+      "end_time": 587.415,
+      "moving": 1,
+      "location": {
+        "heading": 67.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 348.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 563.81,
+      "end_time": 567.374,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "human_vocalization",
+      "start_time": 855.464,
+      "end_time": 859.478,
+      "moving": 0,
+      "location": {
+        "heading": 226.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "bird",
+      "start_time": 824.806,
+      "end_time": 830.071,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "front",
+        "left_right": "0",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 18.798,
+      "end_time": 19.298,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 40.229,
+      "end_time": 42.021,
+      "moving": 0,
+      "location": {
+        "heading": 250.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 69.63,
+      "end_time": 70.842,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 82.994,
+      "end_time": 83.994,
+      "moving": 1,
+      "location": {
+        "heading": 42.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 53.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 111.454,
+      "end_time": 118.9,
+      "moving": 1,
+      "location": {
+        "heading": 33.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 174.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 192.149,
+      "end_time": 205.247,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 192.152,
+      "end_time": 205.56,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 202.076,
+      "end_time": 212.696,
+      "moving": 1,
+      "location": {
+        "heading": 180.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 354.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 211.474,
+      "end_time": 214.494,
+      "moving": 1,
+      "location": {
+        "heading": 266.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 357.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 207.146,
+      "end_time": 208.146,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 210.359,
+      "end_time": 211.359,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 251.078,
+      "end_time": 252.031,
+      "moving": 0,
+      "location": {
+        "heading": 24.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 260.154,
+      "end_time": 260.654,
+      "moving": 0,
+      "location": {
+        "heading": 173.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 291.083,
+      "end_time": 291.883,
+      "moving": 0,
+      "location": {
+        "heading": 31.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 292.844,
+      "end_time": 295.879,
+      "moving": 1,
+      "location": {
+        "heading": 50.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 175.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 294.896,
+      "end_time": 295.896,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "back",
+        "left_right": "0",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 307.899,
+      "end_time": 309.849,
+      "moving": 1,
+      "location": {
+        "heading": 175.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 352.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 319.517,
+      "end_time": 320.517,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 349.676,
+      "end_time": 353.171,
+      "moving": 1,
+      "location": {
+        "heading": 62.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 159.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 424.429,
+      "end_time": 426.849,
+      "moving": 1,
+      "location": {
+        "heading": 24.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 173.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 423.655,
+      "end_time": 433.115,
+      "moving": 1,
+      "location": {
+        "heading": 185.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 208.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 435.953,
+      "end_time": 443.972,
+      "moving": 1,
+      "location": {
+        "heading": 220.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 348.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 474.817,
+      "end_time": 475.717,
+      "moving": 1,
+      "location": {
+        "heading": 30.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 37.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 477.882,
+      "end_time": 480.179,
+      "moving": 1,
+      "location": {
+        "heading": 31.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 38.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 479.474,
+      "end_time": 484.71,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 495.401,
+      "end_time": 496.401,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 497.487,
+      "end_time": 498.487,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 501.019,
+      "end_time": 504.303,
+      "moving": 1,
+      "location": {
+        "heading": 67.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 157.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 505.077,
+      "end_time": 505.677,
+      "moving": 0,
+      "location": {
+        "heading": 161.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 509.512,
+      "end_time": 510.606,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "machine",
+      "start_time": 509.606,
+      "end_time": 511.121,
+      "moving": 0,
+      "location": {
+        "xyz_name": "front",
+        "position": [
+          0.5,
+          -1.5,
+          0.2
+        ],
+        "position_rel": [
+          0.5,
+          -1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 514.07,
+      "end_time": 517.452,
+      "moving": 0,
+      "location": {
+        "heading": 250.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 516.824,
+      "end_time": 517.424,
+      "moving": 0,
+      "location": {
+        "xyz_name": "back",
+        "position": [
+          -0.5,
+          1.5,
+          0.2
+        ],
+        "position_rel": [
+          -0.5,
+          1.5,
+          0.2
+        ]
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 541.463,
+      "end_time": 542.363,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "back",
+        "left_right": "0",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 546.226,
+      "end_time": 547.274,
+      "moving": 1,
+      "location": {
+        "heading": 192.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 247.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 549.316,
+      "end_time": 552.617,
+      "moving": 1,
+      "location": {
+        "heading": 178.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 203.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 555.056,
+      "end_time": 557.319,
+      "moving": 1,
+      "location": {
+        "heading": 211.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 331.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 559.422,
+      "end_time": 560.222,
+      "moving": 0,
+      "location": {
+        "heading": 11.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 589.028,
+      "end_time": 589.991,
+      "moving": 1,
+      "location": {
+        "heading": 56.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 174.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 644.36,
+      "end_time": 645.904,
+      "moving": 1,
+      "location": {
+        "heading": 44.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 22.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 673.947,
+      "end_time": 677.586,
+      "moving": 1,
+      "location": {
+        "heading": 43.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 42.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 679.097,
+      "end_time": 682.572,
+      "moving": 1,
+      "location": {
+        "heading": 52.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 43.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 685.528,
+      "end_time": 687.573,
+      "moving": 1,
+      "location": {
+        "heading": 73.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 173.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 693.404,
+      "end_time": 694.404,
+      "moving": 0,
+      "location": {
+        "heading": null,
+        "front_back": "0",
+        "left_right": "right",
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 707.938,
+      "end_time": 712.97,
+      "moving": 1,
+      "location": {
+        "heading": 18.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 318.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 727.726,
+      "end_time": 728.726,
+      "moving": 0,
+      "location": {
+        "heading": 200.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 726.357,
+      "end_time": 730.0,
+      "moving": 0,
+      "location": {
+        "heading": 256.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 735.395,
+      "end_time": 737.654,
+      "moving": 0,
+      "location": {
+        "heading": 256.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 779.008,
+      "end_time": 782.321,
+      "moving": 1,
+      "location": {
+        "heading": 58.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 170.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 794.665,
+      "end_time": 799.577,
+      "moving": 1,
+      "location": {
+        "heading": 52.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 34.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 801.088,
+      "end_time": 805.174,
+      "moving": 1,
+      "location": {
+        "heading": 38.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 168.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 812.998,
+      "end_time": 816.201,
+      "moving": 1,
+      "location": {
+        "heading": 173.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 226.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "male_speech",
+      "start_time": 821.48,
+      "end_time": 824.163,
+      "moving": 0,
+      "location": {
+        "heading": 199.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 821.238,
+      "end_time": 829.168,
+      "moving": 1,
+      "location": {
+        "heading": 329.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 346.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "footsteps",
+      "start_time": 824.329,
+      "end_time": 828.435,
+      "moving": 1,
+      "location": {
+        "heading": 50.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 169.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 837.171,
+      "end_time": 839.171,
+      "moving": 0,
+      "location": {
+        "heading": 256.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "alarm",
+      "start_time": 844.225,
+      "end_time": 845.225,
+      "moving": 0,
+      "location": {
+        "heading": 256.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    },
+    {
+      "event_name": "vehicle",
+      "start_time": 899.519,
+      "end_time": 901.648,
+      "moving": 1,
+      "location": {
+        "heading": 38.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "location_end": {
+        "heading": 30.0,
+        "front_back": null,
+        "left_right": null,
+        "up_down": "0"
+      },
+      "annotator": "admin",
+      "timestamp": "2026-04-20T18:19:49.274390"
+    }
+  ],
+  "aligned": true,
+  "aligned_audio": "aligned_foa.wav",
+  "aligned_video": "aligned_preview.mp4",
+  "aligned_duration": 901.901,
+  "pruned_to_duration": true,
+  "coord_system": "front_x_left_y_up_z",
+  "listener_body_frame": true
+}
